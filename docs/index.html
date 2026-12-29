@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>魏莘远 · Xinyuan Wei</title>
+<meta name="description" content="魏莘远，上海科技大学信息科学与技术学院电子信息专业硕士研究生。研究兴趣包括机器人感知、运动控制与人机交互。">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%231847d8' rx='8'/%3E%3Cpath d='m6 11 7 18 7-15 7 15 7-18' stroke='%23fff' fill='none' stroke-width='4'/%3E%3C/svg%3E">
+<style>
+:root{
+ --paper:#fff;--type:#121e37;--ink:#273853;--quiet:#58677e;--blue:#1746d8;--line:#d7dfeb;--soft:#f3f7ff;
+ --mono:Consolas,"SFMono-Regular",Menlo,"Liberation Mono",monospace;
+ --serif:Georgia,"Times New Roman",serif;
+ --sans:"Segoe UI",Inter,-apple-system,BlinkMacSystemFont,Arial,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;
+ color-scheme:light;scroll-behavior:smooth;scroll-padding-top:15px
+}
+*{box-sizing:border-box}
+body{margin:0;color:var(--type);background:var(--paper);font:16px/1.65 var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+::selection{background:#d8e6ff;color:#092c98}
+button,a{font:inherit;color:inherit;-webkit-tap-highlight-color:transparent}
+button{cursor:pointer;background:none;border:0;border-radius:0;padding:0}
+a{text-decoration:none}
+a:hover,button:hover{color:var(--blue)}
+:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
+h1,h2,h3,p,figure{margin:0}
+svg{display:block}
+html[lang="zh-CN"] .en,html[lang="en"] .zh,[hidden]{display:none!important}
+.shell{width:min(1100px,88vw);margin:auto}
+.symbols{display:block;position:absolute;left:0;top:0;width:0;height:0;overflow:hidden}
+.skip{position:absolute;z-index:10;left:16px;top:-80px;background:var(--type);color:white;padding:6px 12px}
+.skip:focus{top:12px;color:white}
+header{display:flex;align-items:center;justify-content:space-between;gap:32px;border-bottom:1px solid var(--line);min-height:79px}
+.brand{display:flex;align-items:center;gap:11px;font:600 19px/1 var(--sans);letter-spacing:-.55px}
+.brand svg{width:44px;height:35px;color:var(--blue)}
+nav,.tools{display:flex;align-items:center}
+nav{gap:clamp(20px,2.5vw,38px);margin-left:auto}
+nav a{position:relative;color:var(--ink);font-size:14px;font-weight:500;line-height:40px;white-space:nowrap}
+nav a:after{content:"";position:absolute;bottom:2px;left:0;right:0;background:var(--blue);height:1.5px;transform:scaleX(0);transform-origin:left;transition:transform .18s}
+nav a:hover:after{transform:scaleX(1)}
+.tools{gap:17px;position:relative}
+.tools:before{content:"";height:17px;width:1px;background:var(--line)}
+#lang{display:flex;align-items:center;gap:7px;min-height:40px;font:600 14px var(--sans)}
+#lang svg{width:17px;height:17px}
+#menu{display:none}
+.hero{display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:32px;padding:32px 0 38px;position:relative}
+.lead{align-self:center;padding:15px 0 22px}
+.kicker{display:flex;align-items:center;gap:13px;font-weight:600;font-size:14px;color:var(--blue);letter-spacing:1.8px;margin-bottom:21px}
+.kicker:before{content:"";width:35px;height:2px;background:var(--blue)}
+h1{line-height:1.13;font-weight:700;font-size:clamp(55px,5.32vw,76px);letter-spacing:.04em;margin-left:-.035em}
+h1 em{display:block;letter-spacing:-.048em;color:var(--blue);font:italic 400 clamp(53px,5.25vw,73px)/1.11 var(--serif);margin-top:3px}
+html[lang=en] .kicker{font:600 13px var(--mono);text-transform:uppercase}
+html[lang=en] h1{letter-spacing:-.05em;font:700 clamp(51px,5.55vw,74px)/1.1 var(--serif)}
+html[lang=en] h1 em{font:600 clamp(28px,2.7vw,37px)/1.35 var(--sans);letter-spacing:3px;margin:8px 0}
+.intro{max-width:488px;color:var(--ink);margin-top:24px;font-size:17px;line-height:1.95;letter-spacing:.018em;text-wrap:balance}
+html[lang=en] .intro{font-size:18px;line-height:1.72;letter-spacing:0}
+.cta{display:flex;align-items:center;gap:27px;margin-top:27px}
+.hero-link,.link{display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:15px;line-height:1.6}
+.hero-link{border-bottom:1.5px solid var(--blue);padding:3px 0}
+.hero-link .arrow{color:var(--blue)}
+.arrow{width:1em;height:1em;display:inline-block;vertical-align:-.04em;flex:none;transition:transform .18s ease}
+a:hover .arrow{transform:translate(2px,-2px)}
+figure{isolation:isolate;position:relative;width:100%;max-width:482px;justify-self:end;padding:0 0 7px}
+figure:before{content:"";pointer-events:none;position:absolute;z-index:-1;inset:0 -5% 9%;background-image:radial-gradient(#bfd2f9 .83px,transparent 1px);background-size:15px 15px;mask-image:radial-gradient(ellipse,#000 0%,rgba(0,0,0,.7) 50%,transparent 75%)}
+.blueprint{width:100%;height:auto;max-height:411px;display:block;margin:auto;overflow:visible}
+.cabin,.tag{transition:transform var(--duration,.75s) cubic-bezier(.4,0,.25,1)}
+figcaption{margin:7px auto 0;max-width:401px}
+.caption{display:flex;align-items:center;justify-content:space-between;gap:6px;color:var(--quiet);font-size:12px;letter-spacing:.02em;line-height:23px}
+.caption .small{white-space:nowrap}
+#status{color:var(--blue);font-weight:600}
+.floors{display:grid;grid-template-columns:repeat(10,1fr);margin-top:6px;gap:5px}
+.floors button{font:500 14px/1 var(--mono);aspect-ratio:1.13;background:var(--paper);border:1px solid #c9d5ec;border-radius:5px;color:#254577;transition:background .14s,color .14s,border-color .14s}
+.floors button:hover{color:var(--blue);border-color:var(--blue);background:var(--soft)}
+.floors button.chosen{background:var(--blue);border-color:var(--blue);color:white}
+section{border-top:1px solid var(--line);display:grid;grid-template-columns:27.5% minmax(0,1fr);padding:46px 0 47px}
+.head{display:flex;gap:17px;align-items:baseline;padding-right:15px}
+h2{font-size:24px;line-height:1.45;font-weight:650;letter-spacing:.02em}
+html[lang=en] h2{font-size:25px;line-height:1.22;letter-spacing:-.55px}
+.index{font:500 14px/1.1 var(--mono);color:var(--blue)}
+h3{font-size:20px;line-height:1.55;font-weight:650;letter-spacing:.01em}
+html[lang=en] h3{letter-spacing:-.025em}
+.sub{color:var(--quiet);font-size:15px;line-height:1.82;margin-top:5px}
+.date{font:400 14px/1.65 var(--mono);color:var(--quiet);white-space:nowrap;padding-top:4px;font-variant-numeric:tabular-nums}
+.dot{margin:0 10px}
+.row{display:grid;grid-template-columns:1fr auto;gap:0 20px}
+.thesis{grid-column:1/-1}
+.row+.row,.award+.award,.project+.project{padding-top:24px;margin-top:24px;border-top:1px solid #e8edf4}
+.school+.school{padding-top:24px;margin-top:24px;border-top:1px solid #e8edf4}
+.school-heading{display:flex;align-items:baseline;gap:0 14px;flex-wrap:wrap;margin-bottom:11px}
+.school-heading .sub{margin-top:0}
+.school .row{align-items:baseline;color:var(--ink)}
+.school .row+.row{border-top:none;margin-top:7px;padding-top:0}
+.school .date{padding-top:0;text-align:right}
+.school:first-child .school-heading+.row .degree{font-weight:500}
+.school:first-child .school-heading+.row .date{color:var(--blue)}
+.venue{color:var(--blue);display:flex;align-items:center;gap:11px;font:600 13px/1.65 var(--sans);letter-spacing:.045em}
+.mono,.type{font-family:var(--mono)}
+.mini-line{width:20px;height:1px;background:currentColor;opacity:.6}
+h3.title{font:500 clamp(26px,2.5vw,35px)/1.23 var(--serif);letter-spacing:-.024em;max-width:720px;text-wrap:pretty;margin:13px 0 12px}
+html[lang=en] h3.title{letter-spacing:-.024em}
+.title a .arrow{width:.65em;height:.65em;margin-left:.22em;color:var(--blue)}
+.names{font-size:16px;color:var(--ink)}
+.names strong{font-weight:650;color:var(--type)}
+.abstract,.row p{font-size:16px;color:var(--ink);line-height:1.95;margin-top:17px;grid-column:1/-1;max-width:760px}
+html[lang=en] .abstract,html[lang=en] .row p{line-height:1.78;font-size:17px}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:24px;margin-top:16px}
+.link{color:var(--blue);border-bottom:1px solid transparent}
+.link:hover{text-decoration:underline;text-underline-offset:5px}
+#citation[aria-expanded=true] .arrow{transform:rotate(180deg)}
+#bib{background:var(--soft);padding:18px 22px;margin-top:15px;border-left:2px solid var(--blue)}
+pre{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.65 var(--mono);color:var(--ink)}
+#copied{font-size:14px;color:var(--ink)}
+.award{display:grid;grid-template-columns:24px 1fr auto;align-items:start;gap:16px}
+.award-meta{display:flex;flex-direction:column;align-items:end;font-size:16px;color:var(--blue);line-height:1.8;text-align:right}
+.award-meta b{font-weight:600}
+.award-meta .date{margin-top:6px;padding-top:0}
+.award h3,.project h3{font-size:18px}
+.honor{width:20px;height:24px;color:var(--blue);margin-top:3px}
+.project{display:grid;grid-template-columns:115px 1fr;gap:17px;align-items:start}
+.projectlink .arrow{color:var(--blue);margin-left:.38em;height:.83em;width:.83em}
+.type{font:500 14px/1.7 var(--sans);color:var(--blue);margin-top:2px}
+footer{display:flex;justify-content:space-between;align-items:center;font-size:14px;padding:26px 0 36px;border-top:1px solid var(--line);color:var(--quiet)}
+footer a{display:flex;align-items:center;gap:7px}
+footer .arrow{transform:rotate(180deg)}
+footer a:hover .arrow{transform:translateY(-2px) rotate(180deg)}
+@media(max-width:1000px){
+ .shell{width:90vw}
+ .hero{gap:24px;grid-template-columns:1fr 1fr}
+ h1 em{font-size:clamp(48px,6.18vw,62px)}
+ .intro{font-size:16px}
+ header{gap:21px}
+ nav{gap:17px}
+ nav a{font-size:13px}
+ .head{gap:11px}
+ h2,html[lang=en] h2{font-size:21px}
+ h3{font-size:18px}
+ .row{gap:0 10px}
+ .date{font-size:13px}
+ .award{gap:11px}
+ .award h3{font-size:17px}
+ .award-meta{font-size:15px}
+ .project{grid-template-columns:98px 1fr}
+ .blueprint{max-height:360px}
+}
+@media(max-width:780px){
+ .shell{width:min(89vw,620px)}
+ header{position:relative;min-height:66px;gap:18px;justify-content:space-between;flex-wrap:wrap;z-index:5}
+ .tools{gap:19px}
+ .tools:before{display:none}
+ .brand{font-size:17px;gap:7px}
+ .brand svg{width:37px}
+ #menu{width:30px;height:40px;display:flex;align-items:center;justify-content:center}
+ #menu span{width:21px;height:9px;border-top:1.7px solid;border-bottom:1.7px solid}
+ #menu[aria-expanded=true] span{height:0;border-bottom:none}
+ nav{display:none;position:absolute;inset:100% 0 auto 0;padding:9px 10px;background:var(--paper);box-shadow:0 12px 21px -14px #19377259;border:1px solid var(--line);border-radius:7px}
+ header.open nav{display:flex;flex-direction:column;align-items:stretch;gap:0}
+ nav a{font-size:15px;line-height:46px;padding-left:9px}
+ .hero{display:block;padding:49px 0 39px}
+ .lead{padding:0}
+ .kicker{font-size:13px;margin-bottom:13px}
+ h1{font-size:clamp(48px,11.3vw,63px)}
+ h1 em{font-size:clamp(44px,11.9vw,64px)}
+ html[lang=en] h1{font-size:clamp(43px,11vw,60px)}
+ .intro,html[lang=en] .intro{margin-top:20px;max-width:none;font-size:16px;line-height:1.86}
+ .cta{margin-top:18px;gap:24px}
+ figure{max-width:420px;margin:20px auto 0;padding:0}
+ .blueprint{max-height:340px}
+ figcaption{max-width:395px;margin-top:6px}
+ .floors{gap:4px}
+ .floors button{min-height:34px;width:100%;aspect-ratio:auto}
+ section{display:block;padding:33px 0 36px}
+ .head{margin-bottom:19px}
+ h2,html[lang=en] h2{font-size:22px}
+ .sub{font-size:14px;line-height:1.75}
+ .date{font-size:13px}
+ .abstract,.row p,html[lang=en] .abstract,html[lang=en] .row p{font-size:15.5px;line-height:1.92}
+ .award{grid-template-columns:22px 1fr;gap:8px 10px}
+ .award-meta{display:flex;grid-column:2/-1;flex-direction:row;text-align:left;justify-content:space-between;gap:4px 12px;align-items:center;flex-wrap:wrap}
+ .award-meta .date{margin-top:0}
+ .project{display:block}
+ .type{margin-bottom:5px}
+ .row+.row,.award+.award,.project+.project{padding-top:19px;margin-top:19px}
+ .dot{margin:0 7px}
+ .title{font-size:27px}
+ footer{font-size:13px}
+}
+@media(max-width:540px){
+ .row{grid-template-columns:1fr}
+ .school-heading{display:block}
+ .school .row{display:flex;flex-direction:column-reverse;gap:2px;font-size:15px}
+ .school .row+.row{margin-top:13px}
+ .school .date{font-size:13px}
+ .row .date{padding-top:9px}
+ .row p{margin-top:12px}
+ html[lang=en] .row .dot{display:block;height:0;overflow:hidden}
+ .intro{letter-spacing:0}
+ .names{font-size:15px}
+ .abstract{margin-top:12px}
+ #bib{padding:13px}
+ pre{font-size:13px}
+ .actions{gap:16px}
+ .blueprint{max-height:290px}
+ .floors{gap:3px}
+ .caption{font-size:11.5px}
+}
+@media(max-width:360px){
+ .shell{width:91vw}
+ .floors button{min-height:31px;font-size:13px}
+ .caption{font-size:10px}
+ .award h3,.project h3{font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{scroll-behavior:auto!important;transition:none!important}
+}
+@media print{
+ :root{--type:#000;--ink:#1c1d23;--quiet:#30323a}
+ body{font-size:10pt}
+ .shell{width:100%}
+ .tools,nav,.skip,.actions,figcaption,footer,#bib,.cta{display:none!important}
+ .hero{display:grid;grid-template-columns:1fr 32%;padding:15px 0}
+ .lead{padding:0}
+ h1,h1 em,html[lang=en] h1{font-size:32px}
+ figure{margin:0}
+ .intro,html[lang=en] .intro,.row p,.abstract,html[lang=en] .abstract,html[lang=en] .row p,.sub,.names,.date{font-size:10pt;line-height:1.5}
+ header{min-height:45px}
+ section{display:block;padding:16px 0}
+ .head{margin-bottom:10px;break-after:avoid}
+ h2,html[lang=en] h2{font-size:16px}
+ h3,.award h3,.project h3{font-size:14px}
+ h3.title{font-size:20px}
+ .award,.row,.project,article,.hero{break-inside:avoid}
+ .row+.row,.award+.award,.project+.project{margin-top:10px;padding-top:10px}
+}
+</style>
+<noscript><style>.tools,figcaption,#citation{display:none}</style></noscript>
+</head>
+<body id="top">
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="out" viewBox="0 0 16 16"><path d="M3 13 13 3M4 3h9v9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="expand" viewBox="0 0 16 16"><path d="m3 6 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+<a class="skip" href="#education"><span class="zh">跳转到教育背景</span><span class="en">Skip to education</span></a>
+<div class="shell">
+<header>
+ <a href="#top" class="brand" aria-label="wxyAlkl">
+  <svg viewBox="0 0 51 36" aria-hidden="true" fill="currentColor"><path d="M0 4h8l9.2 21.1L13.5 34zM15.2 4h8l9.3 21.1-3.8 8.9z"/><path d="M13.5 34 25.3 6.8l3.9 9L21.4 34z" opacity=".55"/><path d="M28.7 34 41.8 4H50L36.7 34z"/></svg>
+  wxyAlkl
+ </a>
+ <nav id="navigation" aria-label="导航"><a href="#education"><span class="zh">教育背景</span><span class="en" lang="en">Education</span></a><a href="#publication"><span class="zh">论文成果</span><span class="en" lang="en">Publication</span></a><a href="#awards"><span class="zh">获奖荣誉</span><span class="en" lang="en">Awards</span></a><a href="#experience"><span class="zh">工作经历</span><span class="en" lang="en">Leadership</span></a><a href="#projects"><span class="zh">开源项目</span><span class="en" lang="en">Projects</span></a></nav>
+ <div class="tools">
+  <button type="button" id="lang" aria-label="Switch to English"><svg viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.6" fill="none"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.2" ry="10"/><path d="M2 12h20"/></svg><span class="zh">EN</span><span class="en">中文</span></button>
+  <button type="button" id="menu" aria-expanded="false" aria-controls="navigation" aria-label="菜单"><span aria-hidden="true"></span></button>
+ </div>
+</header>
+<main>
+<div class="hero">
+ <div class="lead">
+  <div class="kicker"><span class="zh">机器人与控制系统</span><span class="en">Robotics &amp; Control Systems</span></div>
+  <h1><span class="zh">魏莘远<em lang="en">Xinyuan Wei</em></span><span class="en">Xinyuan Wei<em lang="zh-CN">魏莘远</em></span></h1>
+  <p class="intro"><span class="zh">我在上海科技大学攻读电子信息硕士学位，关注机器人感知、运动控制与人机交互。</span><span class="en" lang="en">I’m a master’s student at ShanghaiTech University. My research interests include robot perception, motion control, and human–robot interaction.</span></p>
+  <div class="cta"><a class="hero-link" href="https://github.com/wxyAlkl" target="_blank" rel="noopener noreferrer">GitHub<svg class="arrow" aria-hidden="true"><use href="#out"/></svg></a><a class="hero-link" href="https://doi.org/10.23919/CCC64809.2025.11178834" target="_blank" rel="noopener noreferrer">CCC 2025<svg class="arrow" aria-hidden="true"><use href="#out"/></svg></a></div>
+ </div>
+ <figure>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="-3 0 470 438" class="blueprint" aria-hidden="true" fill="none" stroke-linejoin="round"><defs><clipPath id="clip0"><rect x="109.0" y="68.0" width="90" height="305"/></clipPath><clipPath id="clip1"><rect x="200.0" y="99.4" width="90" height="305"/></clipPath><clipPath id="clip2"><rect x="291.0" y="130.8" width="90" height="305"/></clipPath></defs><defs>
+    <linearGradient id="door" x1="0" y1="0" x2="0.3" y2="1"><stop stop-color="#90B6FF"/><stop offset=".54" stop-color="#568BFF"/><stop offset="1" stop-color="#3366EF"/></linearGradient>
+    <linearGradient id="door2" x1=".1" y1="0" x2=".4" y2="1"><stop stop-color="#769FFF"/><stop offset="1" stop-color="#1D54E4"/></linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2=".4"><stop stop-color="#E6EFFF" stop-opacity=".80"/><stop offset=".97" stop-color="#FBFCFF" stop-opacity=".15"/></linearGradient>
+    <linearGradient id="glass2" x1="0" y1=".4" x2=".95" y2="0"><stop stop-color="#9BC2FC" stop-opacity=".28"/><stop offset="1" stop-color="#B0CEFF" stop-opacity=".52"/></linearGradient>
+    <linearGradient id="floorFade"><stop stop-color="#FFF" stop-opacity="0"/><stop offset=".5" stop-color="#FFF"/><stop offset="1" stop-color="#FFF" stop-opacity="0"/></linearGradient>
+    <mask id="fademask"><rect x="0" y="0" width="480" height="460" fill="url(#floorFade)"/></mask>
+    <pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(28)"><path d="M0 0V4" stroke="#3964D4" stroke-width=".8"/></pattern></defs><g mask="url(#fademask)"><path d="M83.00,228.58L-180.00,319.31" stroke="#D7E4FC" stroke-width="0.65" opacity="1"/><path d="M107.00,236.86L-156.00,327.60" stroke="#D7E4FC" stroke-width="0.65" opacity="1"/><path d="M131.00,245.14L-132.00,335.88" stroke="#D7E4FC" stroke-width="0.65" opacity="1"/><path d="M155.00,253.42L-108.00,344.15" stroke="#D7E4FC" stroke-width="0.65" opacity="1"/><path d="M179.00,261.70L-84.00,352.44" stroke="#D7E4FC" stroke-width="0.65" opacity="1"/><path d="M203.00,269.98L-60.00,360.71" stroke="#D7E4FC" stroke-width="0.65" opacity="1"/><path d="M227.00,278.26L-36.00,369.00" stroke="#D7E4FC" stroke-width="0.65" opacity="1"/><path d="M251.00,286.54L-12.00,377.27" stroke="#D7E4FC" stroke-width="0.65" opacity="1"/><path d="M275.00,294.82L12.00,385.56" stroke="#D7E4FC" stroke-width="0.65" opacity="1"/><path d="M299.00,303.10L36.00,393.83" stroke="#D7E4FC" stroke-width="0.65" opacity="1"/><path d="M323.00,311.38L60.00,402.12" stroke="#D7E4FC" stroke-width="0.65" opacity="1"/><path d="M347.00,319.66L84.00,410.39" stroke="#D7E4FC" stroke-width="0.65" opacity="1"/><path d="M371.00,327.94L108.00,418.68" stroke="#D7E4FC" stroke-width="0.65" opacity="1"/><path d="M395.00,336.22L132.00,426.95" stroke="#D7E4FC" stroke-width="0.65" opacity="1"/><path d="M419.00,344.50L156.00,435.24" stroke="#D7E4FC" stroke-width="0.65" opacity="1"/><path d="M443.00,352.78L180.00,443.51" stroke="#D7E4FC" stroke-width="0.65" opacity="1"/><path d="M467.00,361.06L204.00,451.79" stroke="#D7E4FC" stroke-width="0.65" opacity="1"/><path d="M491.00,369.34L228.00,460.07" stroke="#D7E4FC" stroke-width="0.65" opacity="1"/><path d="M515.00,377.62L252.00,468.36" stroke="#D7E4FC" stroke-width="0.65" opacity="1"/><path d="M539.00,385.90L276.00,476.63" stroke="#D7E4FC" stroke-width="0.65" opacity="1"/><path d="M563.00,394.18L300.00,484.91" stroke="#D7E4FC" stroke-width="0.65" opacity="1"/><path d="M587.00,402.46L324.00,493.19" stroke="#D7E4FC" stroke-width="0.65" opacity="1"/><path d="M611.00,410.74L348.00,501.48" stroke="#D7E4FC" stroke-width="0.65" opacity="1"/><path d="M102.00,246.18L607.00,420.40" stroke="#D7E4FC" stroke-width="0.65" opacity="1"/><path d="M78.00,254.46L583.00,428.68" stroke="#D7E4FC" stroke-width="0.65" opacity="1"/><path d="M54.00,262.74L559.00,436.96" stroke="#D7E4FC" stroke-width="0.65" opacity="1"/><path d="M30.00,271.01L535.00,445.24" stroke="#D7E4FC" stroke-width="0.65" opacity="1"/><path d="M6.00,279.30L511.00,453.52" stroke="#D7E4FC" stroke-width="0.65" opacity="1"/><path d="M-18.00,287.57L487.00,461.80" stroke="#D7E4FC" stroke-width="0.65" opacity="1"/><path d="M-42.00,295.86L463.00,470.08" stroke="#D7E4FC" stroke-width="0.65" opacity="1"/><path d="M-66.00,304.13L439.00,478.36" stroke="#D7E4FC" stroke-width="0.65" opacity="1"/><path d="M-90.00,312.42L415.00,486.64" stroke="#D7E4FC" stroke-width="0.65" opacity="1"/><path d="M-114.00,320.69L391.00,494.92" stroke="#D7E4FC" stroke-width="0.65" opacity="1"/><path d="M-138.00,328.98L367.00,503.20" stroke="#D7E4FC" stroke-width="0.65" opacity="1"/></g><polygon points="153.00,306.79 438.00,405.12 351.00,435.13 66.00,336.81" fill="#BFD3FA" stroke-width="0.7" opacity="0.54"/><polygon points="71.00,328.63 344.00,422.81 344.00,416.81 71.00,322.63" fill="#E1EBFC" stroke="#7497E1" stroke-width="0.86" opacity="1"/><polygon points="418.00,397.28 344.00,422.81 344.00,416.81 418.00,391.28" fill="#B2CAFB" stroke="#7497E1" stroke-width="0.86" opacity="1"/><polygon points="145.00,297.10 418.00,391.28 344.00,416.81 71.00,322.63" fill="#F7FAFF" stroke="#7497E1" stroke-width="0.86" opacity="1"/><polygon points="71.00,328.63 344.00,422.81 344.00,416.81 71.00,322.63" fill="url(#hatch)" stroke-width="0.7" opacity="0.45"/><path d="M87.00,283.30L464.00,413.37" stroke="#9BBAEB" stroke-width="0.76" stroke-dasharray="4 4" opacity="1"/><path d="M31.00,302.62L408.00,432.69" stroke="#9BBAEB" stroke-width="0.76" stroke-dasharray="4 4" opacity="1"/><g opacity="0.87"><polygon points="147.00,304.00 215.00,327.46 159.00,346.78 91.00,323.32" fill="#E8EFFE" stroke="#618BEF" stroke-width="0.86" opacity="1"/><polygon points="148.00,306.91 206.00,326.92 158.00,343.48 100.00,323.47" fill="url(#hatch)" stroke="#4C74D3" stroke-width="0.6" opacity="0.64"/><path d="M147.00,304.00L147.00,20.00" stroke="#93AFF3" stroke-width="0.9" stroke-dasharray="4 4" opacity="1"/><path d="M215.00,327.46L215.00,43.46" stroke="#93AFF3" stroke-width="0.9" stroke-dasharray="4 4" opacity="1"/><polygon points="147.00,303.00 215.00,326.46 215.00,69.46 147.00,46.00" fill="url(#glass)" stroke="#7D99DC" stroke-width="0.9" opacity="0.95"/><polygon points="147.00,303.00 91.00,322.32 91.00,65.32 147.00,46.00" fill="url(#glass2)" stroke="#89A7EB" stroke-width="0.7" opacity="0.66"/><path d="M147.00,304.00L147.00,46.00" stroke="#6285D5" stroke-width="1" opacity="1"/><path d="M141.00,306.07L141.00,48.07" stroke="#8AA9E7" stroke-width="0.65" opacity="1"/><path d="M215.00,327.46L215.00,69.46" stroke="#6285D5" stroke-width="1" opacity="1"/><path d="M209.00,329.53L209.00,71.53" stroke="#8AA9E7" stroke-width="0.65" opacity="1"/><path d="M147.00,299.00L215.00,322.46" stroke="#8BABEA" stroke-width="0.65" stroke-dasharray="3 3" opacity="0.76"/><path d="M147.00,299.00L91.00,318.32" stroke="#B2C7F0" stroke-width="0.68" opacity="1"/><path d="M215.00,322.46L209.00,324.53" stroke="#6487DE" stroke-width="0.9" opacity="1"/><path d="M147.00,277.00L215.00,300.46" stroke="#8BABEA" stroke-width="0.65" stroke-dasharray="3 3" opacity="0.76"/><path d="M147.00,277.00L91.00,296.32" stroke="#B2C7F0" stroke-width="0.68" opacity="1"/><path d="M215.00,300.46L209.00,302.53" stroke="#6487DE" stroke-width="0.9" opacity="1"/><path d="M147.00,255.00L215.00,278.46" stroke="#8BABEA" stroke-width="0.65" stroke-dasharray="3 3" opacity="0.76"/><path d="M147.00,255.00L91.00,274.32" stroke="#B2C7F0" stroke-width="0.68" opacity="1"/><path d="M215.00,278.46L209.00,280.53" stroke="#6487DE" stroke-width="0.9" opacity="1"/><path d="M147.00,233.00L215.00,256.46" stroke="#8BABEA" stroke-width="0.65" stroke-dasharray="3 3" opacity="0.76"/><path d="M147.00,233.00L91.00,252.32" stroke="#B2C7F0" stroke-width="0.68" opacity="1"/><path d="M215.00,256.46L209.00,258.53" stroke="#6487DE" stroke-width="0.9" opacity="1"/><path d="M147.00,211.00L215.00,234.46" stroke="#8BABEA" stroke-width="0.65" stroke-dasharray="3 3" opacity="0.76"/><path d="M147.00,211.00L91.00,230.32" stroke="#B2C7F0" stroke-width="0.68" opacity="1"/><path d="M215.00,234.46L209.00,236.53" stroke="#6487DE" stroke-width="0.9" opacity="1"/><path d="M147.00,189.00L215.00,212.46" stroke="#8BABEA" stroke-width="0.65" stroke-dasharray="3 3" opacity="0.76"/><path d="M147.00,189.00L91.00,208.32" stroke="#B2C7F0" stroke-width="0.68" opacity="1"/><path d="M215.00,212.46L209.00,214.53" stroke="#6487DE" stroke-width="0.9" opacity="1"/><path d="M147.00,167.00L215.00,190.46" stroke="#8BABEA" stroke-width="0.65" stroke-dasharray="3 3" opacity="0.76"/><path d="M147.00,167.00L91.00,186.32" stroke="#B2C7F0" stroke-width="0.68" opacity="1"/><path d="M215.00,190.46L209.00,192.53" stroke="#6487DE" stroke-width="0.9" opacity="1"/><path d="M147.00,145.00L215.00,168.46" stroke="#8BABEA" stroke-width="0.65" stroke-dasharray="3 3" opacity="0.76"/><path d="M147.00,145.00L91.00,164.32" stroke="#B2C7F0" stroke-width="0.68" opacity="1"/><path d="M215.00,168.46L209.00,170.53" stroke="#6487DE" stroke-width="0.9" opacity="1"/><path d="M147.00,123.00L215.00,146.46" stroke="#8BABEA" stroke-width="0.65" stroke-dasharray="3 3" opacity="0.76"/><path d="M147.00,123.00L91.00,142.32" stroke="#B2C7F0" stroke-width="0.68" opacity="1"/><path d="M215.00,146.46L209.00,148.53" stroke="#6487DE" stroke-width="0.9" opacity="1"/><path d="M147.00,101.00L215.00,124.46" stroke="#8BABEA" stroke-width="0.65" stroke-dasharray="3 3" opacity="0.76"/><path d="M147.00,101.00L91.00,120.32" stroke="#B2C7F0" stroke-width="0.68" opacity="1"/><path d="M215.00,124.46L209.00,126.53" stroke="#6487DE" stroke-width="0.9" opacity="1"/><path d="M133.00,314.35L133.00,56.35" stroke="#94ADE2" stroke-width="0.83" opacity="1"/><path d="M182.00,331.25L182.00,73.25" stroke="#94ADE2" stroke-width="0.83" opacity="1"/><path d="M150.00,319.67L150.00,65.67" stroke="#6490E5" stroke-width="0.75" stroke-dasharray="3 3" opacity="0.6"/><path d="M154.00,321.05L154.00,67.05" stroke="#6490E5" stroke-width="0.75" stroke-dasharray="3 3" opacity="0.6"/><path d="M158.00,322.43L158.00,68.43" stroke="#6490E5" stroke-width="0.75" stroke-dasharray="3 3" opacity="0.6"/><g clip-path="url(#clip0)"><g id="cabin-0" class="cabin"><path d="M150.00,222.67L150.00,-152.33" stroke="#2447AA" stroke-width="0.88" opacity="1"/><path d="M154.00,224.05L154.00,-150.95" stroke="#2447AA" stroke-width="0.88" opacity="1"/><path d="M158.00,225.43L158.00,-149.57" stroke="#2447AA" stroke-width="0.88" opacity="1"/><polygon points="105.50,274.49 158.50,292.78 158.50,290.18 105.50,271.89" fill="#0C2D90" stroke="#0C2D90" stroke-width="0.75" opacity="1"/><polygon points="200.50,278.29 158.50,292.78 158.50,290.18 200.50,275.69" fill="#0C2D90" stroke="#0C2D90" stroke-width="0.75" opacity="1"/><polygon points="147.50,257.40 200.50,275.69 158.50,290.18 105.50,271.89" fill="#AFC8FF" stroke="#0C2D90" stroke-width="0.75" opacity="1"/><polygon points="105.50,271.89 158.50,290.18 158.50,245.78 105.50,227.49" fill="#3063E8" stroke="#0C2D90" stroke-width="0.8" opacity="1"/><polygon points="200.50,275.69 158.50,290.18 158.50,245.78 200.50,231.29" fill="#163DA3" stroke="#0C2D90" stroke-width="0.8" opacity="1"/><polygon points="147.50,213.00 200.50,231.29 158.50,245.78 105.50,227.49" fill="#96B7FF" stroke="#0C2D90" stroke-width="0.8" opacity="1"/><polygon points="109.50,272.87 154.50,288.40 154.50,250.40 109.50,234.87" fill="#163DA3" stroke="#A2C0FF" stroke-width="0.8" opacity="1"/><polygon points="111.50,273.56 131.50,280.46 131.50,244.46 111.50,237.56" fill="url(#door)" stroke-width="0.7" opacity="1"/><polygon points="132.50,280.81 152.50,287.71 152.50,251.71 132.50,244.81" fill="url(#door2)" stroke-width="0.7" opacity="1"/><polygon points="111.50,273.56 152.50,287.71 152.50,286.26 111.50,272.11" fill="#BBCFFF" stroke-width="0.7" opacity="1"/><polygon points="106.50,229.84 157.50,247.43 157.50,246.43 106.50,228.84" fill="#ACC9FF" stroke-width="0.7" opacity="1"/><path d="M197.50,275.82L197.50,236.32" stroke="#5379E6" stroke-width="0.8" opacity="1"/><path d="M195.50,276.51L195.50,237.01" stroke="#5379E6" stroke-width="0.8" opacity="1"/><path d="M193.50,277.20L193.50,237.70" stroke="#5379E6" stroke-width="0.8" opacity="1"/><path d="M171.50,284.79L171.50,245.29" stroke="#5379E6" stroke-width="0.8" opacity="1"/><path d="M169.50,285.48L169.50,245.98" stroke="#5379E6" stroke-width="0.8" opacity="1"/><path d="M167.50,286.17L167.50,246.67" stroke="#5379E6" stroke-width="0.8" opacity="1"/><polygon points="115.50,227.49 158.50,242.33 158.50,240.33 115.50,225.49" fill="#96B7FF" stroke="#0C2D90" stroke-width="0.6" opacity="1"/><polygon points="190.50,231.29 158.50,242.33 158.50,240.33 190.50,229.29" fill="#8EB1FF" stroke="#0C2D90" stroke-width="0.6" opacity="1"/><polygon points="147.50,214.45 190.50,229.29 158.50,240.33 115.50,225.49" fill="#E1EBFF" stroke="#0C2D90" stroke-width="0.6" opacity="1"/><path d="M149.50,217.21L138.50,221.01" stroke="#163DA3" stroke-width="0.78" opacity="1"/><path d="M152.30,218.18L141.30,221.97" stroke="#163DA3" stroke-width="0.78" opacity="1"/><path d="M155.10,219.14L144.10,222.94" stroke="#163DA3" stroke-width="0.78" opacity="1"/><path d="M157.90,220.11L146.90,223.91" stroke="#163DA3" stroke-width="0.78" opacity="1"/><polygon points="137.50,226.87 154.50,232.74 154.50,228.74 137.50,222.87" fill="#3063E8" stroke="#0C2D90" stroke-width="0.6" opacity="1"/><polygon points="169.50,227.56 154.50,232.74 154.50,228.74 169.50,223.56" fill="#163DA3" stroke="#0C2D90" stroke-width="0.6" opacity="1"/><polygon points="152.50,217.70 169.50,223.56 154.50,228.74 137.50,222.87" fill="#96B7FF" stroke="#0C2D90" stroke-width="0.6" opacity="1"/><polygon points="127.30,240.15 136.30,243.26 136.30,241.26 127.30,238.15" fill="#D7F4FF" stroke-width="0.7" opacity="1"/></g></g><polygon points="215.00,327.46 159.00,346.78 159.00,88.78 215.00,69.46" fill="url(#glass2)" stroke="#7293DC" stroke-width="0.65" opacity="0.22"/><path d="M91.00,323.32L91.00,65.32" stroke="#577BD4" stroke-width="1.05" opacity="1"/><path d="M94.00,322.29L94.00,64.29" stroke="#99B2EE" stroke-width="0.7" opacity="1"/><path d="M91.00,318.32L96.00,316.60" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M91.00,296.32L96.00,294.60" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M91.00,274.32L96.00,272.60" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M91.00,252.32L96.00,250.60" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M91.00,230.32L96.00,228.60" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M91.00,208.32L96.00,206.60" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M91.00,186.32L96.00,184.60" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M91.00,164.32L96.00,162.60" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M91.00,142.32L96.00,140.60" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M91.00,120.32L96.00,118.60" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M159.00,346.78L159.00,88.78" stroke="#577BD4" stroke-width="1.05" opacity="1"/><path d="M162.00,345.75L162.00,87.75" stroke="#99B2EE" stroke-width="0.7" opacity="1"/><path d="M159.00,341.78L164.00,340.06" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M159.00,319.78L164.00,318.06" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M159.00,297.78L164.00,296.06" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M159.00,275.78L164.00,274.06" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M159.00,253.78L164.00,252.06" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M159.00,231.78L164.00,230.06" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M159.00,209.78L164.00,208.06" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M159.00,187.78L164.00,186.06" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M159.00,165.78L164.00,164.06" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M159.00,143.78L164.00,142.06" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M215.00,327.46L215.00,69.46" stroke="#4771D1" stroke-width="0.91" opacity="1"/><polygon points="89.00,65.32 159.00,89.47 159.00,85.47 89.00,61.32" fill="#BDD3FE" stroke="#406ACD" stroke-width="0.8" opacity="1"/><polygon points="217.00,69.46 159.00,89.47 159.00,85.47 217.00,65.46" fill="#7FA3F6" stroke="#406ACD" stroke-width="0.8" opacity="1"/><polygon points="147.00,41.31 217.00,65.46 159.00,85.47 89.00,61.32" fill="#ECF3FF" stroke="#406ACD" stroke-width="0.8" opacity="1"/><polygon points="148.00,44.81 206.00,64.81 158.00,81.38 100.00,61.37" fill="url(#hatch)" stroke="#7190DC" stroke-width="0.6" opacity="0.52"/><polygon points="117.00,58.56 167.00,75.81 167.00,71.81 117.00,54.56" fill="#C1D7FB" stroke="#5370C2" stroke-width="0.6" opacity="1"/><polygon points="191.00,67.53 167.00,75.81 167.00,71.81 191.00,63.53" fill="#B7CEF4" stroke="#5370C2" stroke-width="0.6" opacity="1"/><polygon points="141.00,46.28 191.00,63.53 167.00,71.81 117.00,54.56" fill="#F9FBFF" stroke="#5370C2" stroke-width="0.6" opacity="1"/><polygon points="137.00,57.32 159.00,64.91 159.00,58.91 137.00,51.32" fill="#7095E8" stroke="#3560CF" stroke-width="0.6" opacity="1"/><polygon points="171.00,60.77 159.00,64.91 159.00,58.91 171.00,54.77" fill="#4874CF" stroke="#3560CF" stroke-width="0.6" opacity="1"/><polygon points="149.00,47.18 171.00,54.77 159.00,58.91 137.00,51.32" fill="#DBE9FF" stroke="#3560CF" stroke-width="0.6" opacity="1"/></g><g opacity="1"><polygon points="238.00,335.39 306.00,358.86 250.00,378.18 182.00,354.71" fill="#E8EFFE" stroke="#618BEF" stroke-width="0.86" opacity="1"/><polygon points="239.00,338.30 297.00,358.31 249.00,374.87 191.00,354.86" fill="url(#hatch)" stroke="#4C74D3" stroke-width="0.6" opacity="0.64"/><path d="M238.00,335.39L238.00,51.39" stroke="#93AFF3" stroke-width="0.9" stroke-dasharray="4 4" opacity="1"/><path d="M306.00,358.86L306.00,74.86" stroke="#93AFF3" stroke-width="0.9" stroke-dasharray="4 4" opacity="1"/><polygon points="238.00,334.39 306.00,357.86 306.00,100.86 238.00,77.39" fill="url(#glass)" stroke="#7D99DC" stroke-width="0.9" opacity="0.95"/><polygon points="238.00,334.39 182.00,353.71 182.00,96.71 238.00,77.39" fill="url(#glass2)" stroke="#89A7EB" stroke-width="0.7" opacity="0.66"/><path d="M238.00,335.39L238.00,77.39" stroke="#6285D5" stroke-width="1" opacity="1"/><path d="M232.00,337.46L232.00,79.46" stroke="#8AA9E7" stroke-width="0.65" opacity="1"/><path d="M306.00,358.86L306.00,100.86" stroke="#6285D5" stroke-width="1" opacity="1"/><path d="M300.00,360.93L300.00,102.93" stroke="#8AA9E7" stroke-width="0.65" opacity="1"/><path d="M238.00,330.39L306.00,353.86" stroke="#8BABEA" stroke-width="0.65" stroke-dasharray="3 3" opacity="0.76"/><path d="M238.00,330.39L182.00,349.71" stroke="#B2C7F0" stroke-width="0.68" opacity="1"/><path d="M306.00,353.86L300.00,355.93" stroke="#6487DE" stroke-width="0.9" opacity="1"/><path d="M238.00,308.39L306.00,331.86" stroke="#8BABEA" stroke-width="0.65" stroke-dasharray="3 3" opacity="0.76"/><path d="M238.00,308.39L182.00,327.71" stroke="#B2C7F0" stroke-width="0.68" opacity="1"/><path d="M306.00,331.86L300.00,333.93" stroke="#6487DE" stroke-width="0.9" opacity="1"/><path d="M238.00,286.39L306.00,309.86" stroke="#8BABEA" stroke-width="0.65" stroke-dasharray="3 3" opacity="0.76"/><path d="M238.00,286.39L182.00,305.71" stroke="#B2C7F0" stroke-width="0.68" opacity="1"/><path d="M306.00,309.86L300.00,311.93" stroke="#6487DE" stroke-width="0.9" opacity="1"/><path d="M238.00,264.39L306.00,287.86" stroke="#8BABEA" stroke-width="0.65" stroke-dasharray="3 3" opacity="0.76"/><path d="M238.00,264.39L182.00,283.71" stroke="#B2C7F0" stroke-width="0.68" opacity="1"/><path d="M306.00,287.86L300.00,289.93" stroke="#6487DE" stroke-width="0.9" opacity="1"/><path d="M238.00,242.39L306.00,265.86" stroke="#8BABEA" stroke-width="0.65" stroke-dasharray="3 3" opacity="0.76"/><path d="M238.00,242.39L182.00,261.71" stroke="#B2C7F0" stroke-width="0.68" opacity="1"/><path d="M306.00,265.86L300.00,267.93" stroke="#6487DE" stroke-width="0.9" opacity="1"/><path d="M238.00,220.39L306.00,243.86" stroke="#8BABEA" stroke-width="0.65" stroke-dasharray="3 3" opacity="0.76"/><path d="M238.00,220.39L182.00,239.71" stroke="#B2C7F0" stroke-width="0.68" opacity="1"/><path d="M306.00,243.86L300.00,245.93" stroke="#6487DE" stroke-width="0.9" opacity="1"/><path d="M238.00,198.39L306.00,221.86" stroke="#8BABEA" stroke-width="0.65" stroke-dasharray="3 3" opacity="0.76"/><path d="M238.00,198.39L182.00,217.71" stroke="#B2C7F0" stroke-width="0.68" opacity="1"/><path d="M306.00,221.86L300.00,223.93" stroke="#6487DE" stroke-width="0.9" opacity="1"/><path d="M238.00,176.39L306.00,199.86" stroke="#8BABEA" stroke-width="0.65" stroke-dasharray="3 3" opacity="0.76"/><path d="M238.00,176.39L182.00,195.71" stroke="#B2C7F0" stroke-width="0.68" opacity="1"/><path d="M306.00,199.86L300.00,201.93" stroke="#6487DE" stroke-width="0.9" opacity="1"/><path d="M238.00,154.39L306.00,177.86" stroke="#8BABEA" stroke-width="0.65" stroke-dasharray="3 3" opacity="0.76"/><path d="M238.00,154.39L182.00,173.71" stroke="#B2C7F0" stroke-width="0.68" opacity="1"/><path d="M306.00,177.86L300.00,179.93" stroke="#6487DE" stroke-width="0.9" opacity="1"/><path d="M238.00,132.39L306.00,155.86" stroke="#8BABEA" stroke-width="0.65" stroke-dasharray="3 3" opacity="0.76"/><path d="M238.00,132.39L182.00,151.71" stroke="#B2C7F0" stroke-width="0.68" opacity="1"/><path d="M306.00,155.86L300.00,157.93" stroke="#6487DE" stroke-width="0.9" opacity="1"/><path d="M224.00,345.75L224.00,87.75" stroke="#94ADE2" stroke-width="0.83" opacity="1"/><path d="M273.00,362.65L273.00,104.65" stroke="#94ADE2" stroke-width="0.83" opacity="1"/><path d="M241.00,351.06L241.00,97.06" stroke="#6490E5" stroke-width="0.75" stroke-dasharray="3 3" opacity="0.6"/><path d="M245.00,352.44L245.00,98.44" stroke="#6490E5" stroke-width="0.75" stroke-dasharray="3 3" opacity="0.6"/><path d="M249.00,353.82L249.00,99.82" stroke="#6490E5" stroke-width="0.75" stroke-dasharray="3 3" opacity="0.6"/><g clip-path="url(#clip1)"><g id="cabin-1" class="cabin"><path d="M241.00,144.06L241.00,-120.94" stroke="#2447AA" stroke-width="0.88" opacity="1"/><path d="M245.00,145.44L245.00,-119.56" stroke="#2447AA" stroke-width="0.88" opacity="1"/><path d="M249.00,146.82L249.00,-118.18" stroke="#2447AA" stroke-width="0.88" opacity="1"/><polygon points="196.50,195.89 249.50,214.17 249.50,211.57 196.50,193.29" fill="#0C2D90" stroke="#0C2D90" stroke-width="0.75" opacity="1"/><polygon points="291.50,199.68 249.50,214.17 249.50,211.57 291.50,197.08" fill="#0C2D90" stroke="#0C2D90" stroke-width="0.75" opacity="1"/><polygon points="238.50,178.80 291.50,197.08 249.50,211.57 196.50,193.29" fill="#AFC8FF" stroke="#0C2D90" stroke-width="0.75" opacity="1"/><polygon points="196.50,193.29 249.50,211.57 249.50,167.17 196.50,148.89" fill="#184EE9" stroke="#0C2D90" stroke-width="0.8" opacity="1"/><polygon points="291.50,197.08 249.50,211.57 249.50,167.17 291.50,152.68" fill="#0A2FAD" stroke="#0C2D90" stroke-width="0.8" opacity="1"/><polygon points="238.50,134.40 291.50,152.68 249.50,167.17 196.50,148.89" fill="#6D98FF" stroke="#0C2D90" stroke-width="0.8" opacity="1"/><polygon points="200.50,194.27 245.50,209.79 245.50,171.79 200.50,156.27" fill="#0A2FAD" stroke="#A2C0FF" stroke-width="0.8" opacity="1"/><polygon points="202.50,194.96 222.50,201.86 222.50,165.86 202.50,158.96" fill="url(#door)" stroke-width="0.7" opacity="1"/><polygon points="223.50,202.20 243.50,209.10 243.50,173.10 223.50,166.20" fill="url(#door2)" stroke-width="0.7" opacity="1"/><polygon points="202.50,194.96 243.50,209.10 243.50,207.65 202.50,193.51" fill="#BBCFFF" stroke-width="0.7" opacity="1"/><polygon points="197.50,151.23 248.50,168.83 248.50,167.83 197.50,150.23" fill="#ACC9FF" stroke-width="0.7" opacity="1"/><path d="M288.50,197.22L288.50,157.72" stroke="#5379E6" stroke-width="0.8" opacity="1"/><path d="M286.50,197.91L286.50,158.41" stroke="#5379E6" stroke-width="0.8" opacity="1"/><path d="M284.50,198.60L284.50,159.10" stroke="#5379E6" stroke-width="0.8" opacity="1"/><path d="M262.50,206.19L262.50,166.69" stroke="#5379E6" stroke-width="0.8" opacity="1"/><path d="M260.50,206.88L260.50,167.38" stroke="#5379E6" stroke-width="0.8" opacity="1"/><path d="M258.50,207.57L258.50,168.07" stroke="#5379E6" stroke-width="0.8" opacity="1"/><polygon points="206.50,148.89 249.50,163.72 249.50,161.72 206.50,146.89" fill="#6D98FF" stroke="#0C2D90" stroke-width="0.6" opacity="1"/><polygon points="281.50,152.68 249.50,163.72 249.50,161.72 281.50,150.68" fill="#8EB1FF" stroke="#0C2D90" stroke-width="0.6" opacity="1"/><polygon points="238.50,135.85 281.50,150.68 249.50,161.72 206.50,146.89" fill="#D6E4FF" stroke="#0C2D90" stroke-width="0.6" opacity="1"/><path d="M240.50,138.61L229.50,142.40" stroke="#0A2FAD" stroke-width="0.78" opacity="1"/><path d="M243.30,139.57L232.30,143.37" stroke="#0A2FAD" stroke-width="0.78" opacity="1"/><path d="M246.10,140.54L235.10,144.33" stroke="#0A2FAD" stroke-width="0.78" opacity="1"/><path d="M248.90,141.51L237.90,145.30" stroke="#0A2FAD" stroke-width="0.78" opacity="1"/><polygon points="228.50,148.27 245.50,154.13 245.50,150.13 228.50,144.27" fill="#184EE9" stroke="#0C2D90" stroke-width="0.6" opacity="1"/><polygon points="260.50,148.96 245.50,154.13 245.50,150.13 260.50,144.96" fill="#0A2FAD" stroke="#0C2D90" stroke-width="0.6" opacity="1"/><polygon points="243.50,139.09 260.50,144.96 245.50,150.13 228.50,144.27" fill="#6D98FF" stroke="#0C2D90" stroke-width="0.6" opacity="1"/><polygon points="218.30,161.55 227.30,164.65 227.30,162.65 218.30,159.55" fill="#D7F4FF" stroke-width="0.7" opacity="1"/></g></g><polygon points="306.00,358.86 250.00,378.18 250.00,120.18 306.00,100.86" fill="url(#glass2)" stroke="#7293DC" stroke-width="0.65" opacity="0.22"/><path d="M182.00,354.71L182.00,96.71" stroke="#577BD4" stroke-width="1.05" opacity="1"/><path d="M185.00,353.68L185.00,95.68" stroke="#99B2EE" stroke-width="0.7" opacity="1"/><path d="M182.00,349.71L187.00,347.99" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M182.00,327.71L187.00,325.99" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M182.00,305.71L187.00,303.99" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M182.00,283.71L187.00,281.99" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M182.00,261.71L187.00,259.99" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M182.00,239.71L187.00,237.99" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M182.00,217.71L187.00,215.99" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M182.00,195.71L187.00,193.99" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M182.00,173.71L187.00,171.99" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M182.00,151.71L187.00,149.99" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M250.00,378.18L250.00,120.18" stroke="#577BD4" stroke-width="1.05" opacity="1"/><path d="M253.00,377.14L253.00,119.14" stroke="#99B2EE" stroke-width="0.7" opacity="1"/><path d="M250.00,373.18L255.00,371.45" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M250.00,351.18L255.00,349.45" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M250.00,329.18L255.00,327.45" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M250.00,307.18L255.00,305.45" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M250.00,285.18L255.00,283.45" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M250.00,263.18L255.00,261.45" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M250.00,241.18L255.00,239.45" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M250.00,219.18L255.00,217.45" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M250.00,197.18L255.00,195.45" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M250.00,175.18L255.00,173.45" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M306.00,358.86L306.00,100.86" stroke="#4771D1" stroke-width="0.91" opacity="1"/><polygon points="180.00,96.71 250.00,120.87 250.00,116.87 180.00,92.71" fill="#BDD3FE" stroke="#406ACD" stroke-width="0.8" opacity="1"/><polygon points="308.00,100.86 250.00,120.87 250.00,116.87 308.00,96.86" fill="#7FA3F6" stroke="#406ACD" stroke-width="0.8" opacity="1"/><polygon points="238.00,72.70 308.00,96.86 250.00,116.87 180.00,92.71" fill="#ECF3FF" stroke="#406ACD" stroke-width="0.8" opacity="1"/><polygon points="239.00,76.20 297.00,96.21 249.00,112.77 191.00,92.76" fill="url(#hatch)" stroke="#7190DC" stroke-width="0.6" opacity="0.52"/><polygon points="208.00,89.95 258.00,107.20 258.00,103.20 208.00,85.95" fill="#C1D7FB" stroke="#5370C2" stroke-width="0.6" opacity="1"/><polygon points="282.00,98.93 258.00,107.20 258.00,103.20 282.00,94.93" fill="#B7CEF4" stroke="#5370C2" stroke-width="0.6" opacity="1"/><polygon points="232.00,77.68 282.00,94.93 258.00,103.20 208.00,85.95" fill="#F9FBFF" stroke="#5370C2" stroke-width="0.6" opacity="1"/><polygon points="228.00,88.71 250.00,96.31 250.00,90.31 228.00,82.71" fill="#7095E8" stroke="#3560CF" stroke-width="0.6" opacity="1"/><polygon points="262.00,92.17 250.00,96.31 250.00,90.31 262.00,86.17" fill="#4874CF" stroke="#3560CF" stroke-width="0.6" opacity="1"/><polygon points="240.00,78.57 262.00,86.17 250.00,90.31 228.00,82.71" fill="#DBE9FF" stroke="#3560CF" stroke-width="0.6" opacity="1"/></g><g opacity="0.87"><polygon points="329.00,366.79 397.00,390.25 341.00,409.57 273.00,386.11" fill="#E8EFFE" stroke="#618BEF" stroke-width="0.86" opacity="1"/><polygon points="330.00,369.69 388.00,389.70 340.00,406.26 282.00,386.25" fill="url(#hatch)" stroke="#4C74D3" stroke-width="0.6" opacity="0.64"/><path d="M329.00,366.79L329.00,82.79" stroke="#93AFF3" stroke-width="0.9" stroke-dasharray="4 4" opacity="1"/><path d="M397.00,390.25L397.00,106.25" stroke="#93AFF3" stroke-width="0.9" stroke-dasharray="4 4" opacity="1"/><polygon points="329.00,365.79 397.00,389.25 397.00,132.25 329.00,108.79" fill="url(#glass)" stroke="#7D99DC" stroke-width="0.9" opacity="0.95"/><polygon points="329.00,365.79 273.00,385.11 273.00,128.11 329.00,108.79" fill="url(#glass2)" stroke="#89A7EB" stroke-width="0.7" opacity="0.66"/><path d="M329.00,366.79L329.00,108.79" stroke="#6285D5" stroke-width="1" opacity="1"/><path d="M323.00,368.86L323.00,110.86" stroke="#8AA9E7" stroke-width="0.65" opacity="1"/><path d="M397.00,390.25L397.00,132.25" stroke="#6285D5" stroke-width="1" opacity="1"/><path d="M391.00,392.32L391.00,134.32" stroke="#8AA9E7" stroke-width="0.65" opacity="1"/><path d="M329.00,361.79L397.00,385.25" stroke="#8BABEA" stroke-width="0.65" stroke-dasharray="3 3" opacity="0.76"/><path d="M329.00,361.79L273.00,381.11" stroke="#B2C7F0" stroke-width="0.68" opacity="1"/><path d="M397.00,385.25L391.00,387.32" stroke="#6487DE" stroke-width="0.9" opacity="1"/><path d="M329.00,339.79L397.00,363.25" stroke="#8BABEA" stroke-width="0.65" stroke-dasharray="3 3" opacity="0.76"/><path d="M329.00,339.79L273.00,359.11" stroke="#B2C7F0" stroke-width="0.68" opacity="1"/><path d="M397.00,363.25L391.00,365.32" stroke="#6487DE" stroke-width="0.9" opacity="1"/><path d="M329.00,317.79L397.00,341.25" stroke="#8BABEA" stroke-width="0.65" stroke-dasharray="3 3" opacity="0.76"/><path d="M329.00,317.79L273.00,337.11" stroke="#B2C7F0" stroke-width="0.68" opacity="1"/><path d="M397.00,341.25L391.00,343.32" stroke="#6487DE" stroke-width="0.9" opacity="1"/><path d="M329.00,295.79L397.00,319.25" stroke="#8BABEA" stroke-width="0.65" stroke-dasharray="3 3" opacity="0.76"/><path d="M329.00,295.79L273.00,315.11" stroke="#B2C7F0" stroke-width="0.68" opacity="1"/><path d="M397.00,319.25L391.00,321.32" stroke="#6487DE" stroke-width="0.9" opacity="1"/><path d="M329.00,273.79L397.00,297.25" stroke="#8BABEA" stroke-width="0.65" stroke-dasharray="3 3" opacity="0.76"/><path d="M329.00,273.79L273.00,293.11" stroke="#B2C7F0" stroke-width="0.68" opacity="1"/><path d="M397.00,297.25L391.00,299.32" stroke="#6487DE" stroke-width="0.9" opacity="1"/><path d="M329.00,251.79L397.00,275.25" stroke="#8BABEA" stroke-width="0.65" stroke-dasharray="3 3" opacity="0.76"/><path d="M329.00,251.79L273.00,271.11" stroke="#B2C7F0" stroke-width="0.68" opacity="1"/><path d="M397.00,275.25L391.00,277.32" stroke="#6487DE" stroke-width="0.9" opacity="1"/><path d="M329.00,229.79L397.00,253.25" stroke="#8BABEA" stroke-width="0.65" stroke-dasharray="3 3" opacity="0.76"/><path d="M329.00,229.79L273.00,249.11" stroke="#B2C7F0" stroke-width="0.68" opacity="1"/><path d="M397.00,253.25L391.00,255.32" stroke="#6487DE" stroke-width="0.9" opacity="1"/><path d="M329.00,207.79L397.00,231.25" stroke="#8BABEA" stroke-width="0.65" stroke-dasharray="3 3" opacity="0.76"/><path d="M329.00,207.79L273.00,227.11" stroke="#B2C7F0" stroke-width="0.68" opacity="1"/><path d="M397.00,231.25L391.00,233.32" stroke="#6487DE" stroke-width="0.9" opacity="1"/><path d="M329.00,185.79L397.00,209.25" stroke="#8BABEA" stroke-width="0.65" stroke-dasharray="3 3" opacity="0.76"/><path d="M329.00,185.79L273.00,205.11" stroke="#B2C7F0" stroke-width="0.68" opacity="1"/><path d="M397.00,209.25L391.00,211.32" stroke="#6487DE" stroke-width="0.9" opacity="1"/><path d="M329.00,163.79L397.00,187.25" stroke="#8BABEA" stroke-width="0.65" stroke-dasharray="3 3" opacity="0.76"/><path d="M329.00,163.79L273.00,183.11" stroke="#B2C7F0" stroke-width="0.68" opacity="1"/><path d="M397.00,187.25L391.00,189.32" stroke="#6487DE" stroke-width="0.9" opacity="1"/><path d="M315.00,377.14L315.00,119.14" stroke="#94ADE2" stroke-width="0.83" opacity="1"/><path d="M364.00,394.04L364.00,136.04" stroke="#94ADE2" stroke-width="0.83" opacity="1"/><path d="M332.00,382.45L332.00,128.45" stroke="#6490E5" stroke-width="0.75" stroke-dasharray="3 3" opacity="0.6"/><path d="M336.00,383.83L336.00,129.83" stroke="#6490E5" stroke-width="0.75" stroke-dasharray="3 3" opacity="0.6"/><path d="M340.00,385.21L340.00,131.21" stroke="#6490E5" stroke-width="0.75" stroke-dasharray="3 3" opacity="0.6"/><g clip-path="url(#clip2)"><g id="cabin-2" class="cabin"><path d="M332.00,241.45L332.00,-89.55" stroke="#2447AA" stroke-width="0.88" opacity="1"/><path d="M336.00,242.83L336.00,-88.17" stroke="#2447AA" stroke-width="0.88" opacity="1"/><path d="M340.00,244.21L340.00,-86.79" stroke="#2447AA" stroke-width="0.88" opacity="1"/><polygon points="287.50,293.28 340.50,311.57 340.50,308.97 287.50,290.68" fill="#0C2D90" stroke="#0C2D90" stroke-width="0.75" opacity="1"/><polygon points="382.50,297.08 340.50,311.57 340.50,308.97 382.50,294.48" fill="#0C2D90" stroke="#0C2D90" stroke-width="0.75" opacity="1"/><polygon points="329.50,276.19 382.50,294.48 340.50,308.97 287.50,290.68" fill="#AFC8FF" stroke="#0C2D90" stroke-width="0.75" opacity="1"/><polygon points="287.50,290.68 340.50,308.97 340.50,264.57 287.50,246.28" fill="#3063E8" stroke="#0C2D90" stroke-width="0.8" opacity="1"/><polygon points="382.50,294.48 340.50,308.97 340.50,264.57 382.50,250.08" fill="#163DA3" stroke="#0C2D90" stroke-width="0.8" opacity="1"/><polygon points="329.50,231.79 382.50,250.08 340.50,264.57 287.50,246.28" fill="#96B7FF" stroke="#0C2D90" stroke-width="0.8" opacity="1"/><polygon points="291.50,291.66 336.50,307.19 336.50,269.19 291.50,253.66" fill="#163DA3" stroke="#A2C0FF" stroke-width="0.8" opacity="1"/><polygon points="293.50,292.35 313.50,299.25 313.50,263.25 293.50,256.35" fill="url(#door)" stroke-width="0.7" opacity="1"/><polygon points="314.50,299.60 334.50,306.50 334.50,270.50 314.50,263.60" fill="url(#door2)" stroke-width="0.7" opacity="1"/><polygon points="293.50,292.35 334.50,306.50 334.50,305.05 293.50,290.90" fill="#BBCFFF" stroke-width="0.7" opacity="1"/><polygon points="288.50,248.63 339.50,266.22 339.50,265.22 288.50,247.63" fill="#ACC9FF" stroke-width="0.7" opacity="1"/><path d="M379.50,294.61L379.50,255.11" stroke="#5379E6" stroke-width="0.8" opacity="1"/><path d="M377.50,295.30L377.50,255.80" stroke="#5379E6" stroke-width="0.8" opacity="1"/><path d="M375.50,295.99L375.50,256.49" stroke="#5379E6" stroke-width="0.8" opacity="1"/><path d="M353.50,303.58L353.50,264.08" stroke="#5379E6" stroke-width="0.8" opacity="1"/><path d="M351.50,304.27L351.50,264.77" stroke="#5379E6" stroke-width="0.8" opacity="1"/><path d="M349.50,304.96L349.50,265.46" stroke="#5379E6" stroke-width="0.8" opacity="1"/><polygon points="297.50,246.28 340.50,261.12 340.50,259.12 297.50,244.28" fill="#96B7FF" stroke="#0C2D90" stroke-width="0.6" opacity="1"/><polygon points="372.50,250.08 340.50,261.12 340.50,259.12 372.50,248.08" fill="#8EB1FF" stroke="#0C2D90" stroke-width="0.6" opacity="1"/><polygon points="329.50,233.24 372.50,248.08 340.50,259.12 297.50,244.28" fill="#E1EBFF" stroke="#0C2D90" stroke-width="0.6" opacity="1"/><path d="M331.50,236.00L320.50,239.80" stroke="#163DA3" stroke-width="0.78" opacity="1"/><path d="M334.30,236.97L323.30,240.76" stroke="#163DA3" stroke-width="0.78" opacity="1"/><path d="M337.10,237.93L326.10,241.73" stroke="#163DA3" stroke-width="0.78" opacity="1"/><path d="M339.90,238.90L328.90,242.70" stroke="#163DA3" stroke-width="0.78" opacity="1"/><polygon points="319.50,245.66 336.50,251.53 336.50,247.53 319.50,241.66" fill="#3063E8" stroke="#0C2D90" stroke-width="0.6" opacity="1"/><polygon points="351.50,246.35 336.50,251.53 336.50,247.53 351.50,242.35" fill="#163DA3" stroke="#0C2D90" stroke-width="0.6" opacity="1"/><polygon points="334.50,236.49 351.50,242.35 336.50,247.53 319.50,241.66" fill="#96B7FF" stroke="#0C2D90" stroke-width="0.6" opacity="1"/><polygon points="309.30,258.94 318.30,262.05 318.30,260.05 309.30,256.94" fill="#D7F4FF" stroke-width="0.7" opacity="1"/></g></g><polygon points="397.00,390.25 341.00,409.57 341.00,151.57 397.00,132.25" fill="url(#glass2)" stroke="#7293DC" stroke-width="0.65" opacity="0.22"/><path d="M273.00,386.11L273.00,128.11" stroke="#577BD4" stroke-width="1.05" opacity="1"/><path d="M276.00,385.07L276.00,127.07" stroke="#99B2EE" stroke-width="0.7" opacity="1"/><path d="M273.00,381.11L278.00,379.38" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M273.00,359.11L278.00,357.38" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M273.00,337.11L278.00,335.38" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M273.00,315.11L278.00,313.38" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M273.00,293.11L278.00,291.38" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M273.00,271.11L278.00,269.38" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M273.00,249.11L278.00,247.38" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M273.00,227.11L278.00,225.38" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M273.00,205.11L278.00,203.38" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M273.00,183.11L278.00,181.38" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M341.00,409.57L341.00,151.57" stroke="#577BD4" stroke-width="1.05" opacity="1"/><path d="M344.00,408.53L344.00,150.53" stroke="#99B2EE" stroke-width="0.7" opacity="1"/><path d="M341.00,404.57L346.00,402.85" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M341.00,382.57L346.00,380.85" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M341.00,360.57L346.00,358.85" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M341.00,338.57L346.00,336.85" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M341.00,316.57L346.00,314.85" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M341.00,294.57L346.00,292.85" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M341.00,272.57L346.00,270.85" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M341.00,250.57L346.00,248.85" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M341.00,228.57L346.00,226.85" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M341.00,206.57L346.00,204.85" stroke="#436DCF" stroke-width="0.84" opacity="1"/><path d="M397.00,390.25L397.00,132.25" stroke="#4771D1" stroke-width="0.91" opacity="1"/><polygon points="271.00,128.11 341.00,152.26 341.00,148.26 271.00,124.11" fill="#BDD3FE" stroke="#406ACD" stroke-width="0.8" opacity="1"/><polygon points="399.00,132.25 341.00,152.26 341.00,148.26 399.00,128.25" fill="#7FA3F6" stroke="#406ACD" stroke-width="0.8" opacity="1"/><polygon points="329.00,104.10 399.00,128.25 341.00,148.26 271.00,124.11" fill="#ECF3FF" stroke="#406ACD" stroke-width="0.8" opacity="1"/><polygon points="330.00,107.59 388.00,127.60 340.00,144.16 282.00,124.15" fill="url(#hatch)" stroke="#7190DC" stroke-width="0.6" opacity="0.52"/><polygon points="299.00,121.35 349.00,138.60 349.00,134.60 299.00,117.35" fill="#C1D7FB" stroke="#5370C2" stroke-width="0.6" opacity="1"/><polygon points="373.00,130.32 349.00,138.60 349.00,134.60 373.00,126.32" fill="#B7CEF4" stroke="#5370C2" stroke-width="0.6" opacity="1"/><polygon points="323.00,109.07 373.00,126.32 349.00,134.60 299.00,117.35" fill="#F9FBFF" stroke="#5370C2" stroke-width="0.6" opacity="1"/><polygon points="319.00,120.11 341.00,127.70 341.00,121.70 319.00,114.11" fill="#7095E8" stroke="#3560CF" stroke-width="0.6" opacity="1"/><polygon points="353.00,123.56 341.00,127.70 341.00,121.70 353.00,117.56" fill="#4874CF" stroke="#3560CF" stroke-width="0.6" opacity="1"/><polygon points="331.00,109.97 353.00,117.56 341.00,121.70 319.00,114.11" fill="#DBE9FF" stroke="#3560CF" stroke-width="0.6" opacity="1"/></g><g id="tag-0" class="tag" fill="#1848DC"><path d="M91.0 249.3l-18 -33H29.0" fill="none" stroke="#1848DC" stroke-width=".9"/><circle cx="91" cy="249.3" r="3" fill="#1848DC" stroke="white" stroke-width="1.2"/><text x="25" y="210.3" font-family="Consolas, Courier New, monospace" text-anchor="middle" font-size="14" font-weight="bold">A<tspan class="level" id="floor-0">·03</tspan></text></g><g id="tag-1" class="tag" fill="#1848DC"><path d="M281.0 93.8l18 -49H343.0" fill="none" stroke="#1848DC" stroke-width=".9"/><circle cx="281" cy="93.8" r="3" fill="#1848DC" stroke="white" stroke-width="1.2"/><text x="347" y="38.8" font-family="Consolas, Courier New, monospace" text-anchor="middle" font-size="14" font-weight="bold">B<tspan class="level" id="floor-1">·08</tspan></text></g><g id="tag-2" class="tag" fill="#1848DC"><path d="M397.0 272.2l18 -22H439.0" fill="none" stroke="#1848DC" stroke-width=".9"/><circle cx="397" cy="272.2" r="3" fill="#1848DC" stroke="white" stroke-width="1.2"/><text x="443" y="244.2" font-family="Consolas, Courier New, monospace" text-anchor="middle" font-size="14" font-weight="bold">C<tspan class="level" id="floor-2">·05</tspan></text></g></svg>
+  <figcaption>
+   <div class="caption"><span class="small"><span class="zh">就近派梯示意 · 点击楼层呼梯</span><span class="en">Nearest car · Pick a floor</span></span><span id="status" aria-live="polite"></span></div>
+   <div class="floors" role="group" aria-label="选择呼梯楼层"><button type="button" data-floor="1" aria-label="1 楼">1</button><button type="button" data-floor="2" aria-label="2 楼">2</button><button type="button" data-floor="3" aria-label="3 楼">3</button><button type="button" data-floor="4" aria-label="4 楼">4</button><button type="button" data-floor="5" aria-label="5 楼">5</button><button type="button" data-floor="6" aria-label="6 楼">6</button><button type="button" data-floor="7" aria-label="7 楼">7</button><button type="button" data-floor="8" aria-label="8 楼">8</button><button type="button" data-floor="9" aria-label="9 楼">9</button><button type="button" data-floor="10" aria-label="10 楼">10</button></div>
+  </figcaption>
+ </figure>
+</div>
+<section id="education" aria-labelledby="h-education"><div class="head"><span class="index" aria-hidden="true">01</span><h2 id="h-education"><span class="zh">教育背景</span><span class="en" lang="en">Education</span></h2></div><div class="body"><div class="school"><div class="school-heading"><h3><span class="zh">上海科技大学</span><span class="en" lang="en">ShanghaiTech University</span></h3><div class="sub"><span class="zh">信息科学与技术学院</span><span class="en" lang="en">School of Information Science and Technology</span></div></div><div class="row"><div class="degree"><span class="zh">电子信息专业硕士（全日制，三年制，推免入学）</span><span class="en" lang="en">Professional master’s in Electronic Information (full-time, three years, admitted by recommendation)</span></div><div class="date"><time datetime="2026-09">2026.09</time> – <span class="zh">至今</span><span class="en" lang="en">Present</span></div></div><div class="row"><div class="degree"><span class="zh">访问生（本科毕业设计）</span><span class="en" lang="en">Visiting student, undergraduate thesis project</span></div><div class="date"><time datetime="2026-04">2026.04</time> – <time datetime="2026-09">2026.09</time></div></div></div><div class="school"><div class="school-heading"><h3><span class="zh">中国地质大学（武汉）</span><span class="en" lang="en">China University of Geosciences (Wuhan)</span></h3><div class="sub"><span class="zh">人工智能与自动化学院</span><span class="en" lang="en">School of Artificial Intelligence and Automation</span></div></div><div class="row"><div class="degree"><span class="zh">自动化专业本科</span><span class="en" lang="en">B.Eng. in Automation</span></div><div class="date"><time datetime="2022-09">2022.09</time> – <time datetime="2026-06">2026.06</time></div></div><div class="sub thesis"><span class="zh">本科毕业论文《面向 Unitree G1 机器人的大语言模型语音交互系统实现》</span><span class="en" lang="en">Undergraduate thesis on implementing a voice interface for the Unitree G1 robot using a large language model.</span></div></div></div></section>
+<section id="publication" aria-labelledby="h-publication"><div class="head"><span class="index" aria-hidden="true">02</span><h2 id="h-publication"><span class="zh">论文成果</span><span class="en" lang="en">Publication</span></h2></div><div class="body"><article>
+      <div class="venue"><span class="mono">CCC 2025</span><span class="mini-line"></span><span class="zh">第一作者</span><span class="en" lang="en">First author</span></div>
+      <h3 class="title" lang="en"><a class="paper-title" href="https://doi.org/10.23919/CCC64809.2025.11178834" target="_blank" rel="noopener noreferrer">A Type of Group-Elevators Control Algorithm Based on Fuzzy Rules<svg class="arrow" aria-hidden="true"><use href="#out"/></svg></a></h3>
+      <div class="names"><strong>Xinyuan Wei</strong>, Ruixue Chen, Yinghua Fan, Wangyong He</div>
+      <div class="sub"><span class="zh">第 44 届中国控制会议 · 重庆 · 第 2921–2927 页</span><span class="en" lang="en">44th Chinese Control Conference · Chongqing, China · pp. 2921–2927</span></div>
+      <p class="abstract"><span class="zh">有人按下呼梯键时，最近的电梯可能已经满载。我们根据各梯的载重和待执行任务数，用模糊规则调整候梯时间、长候梯率、能耗和运行时间的权重。我在西门子 S7-1200 PLC 上实现了调度算法，并在三梯十层的半实物仿真平台上完成验证。</span><span class="en" lang="en">The nearest elevator may already be full. We used fuzzy rules to weight waiting time, the share of long waits, energy use and travel time according to each car’s load and pending tasks. I implemented the controller on a Siemens S7-1200 PLC and tested it in a hardware-in-the-loop simulation of three elevators serving ten floors.</span></p>
+      <div class="actions"><a class="link" href="https://ieeexplore.ieee.org/document/11178834/" target="_blank" rel="noopener noreferrer">IEEE Xplore<svg class="arrow" aria-hidden="true"><use href="#out"/></svg></a>
+      <button type="button" class="link" aria-expanded="false" aria-controls="bib" id="citation">BibTeX <svg class="arrow" aria-hidden="true"><use href="#expand"/></svg></button></div>
+      <div id="bib" hidden><pre tabindex="0">@inproceedings{wei2025elevators,
+  author    = {Wei, Xinyuan and Chen, Ruixue and Fan, Yinghua and He, Wangyong},
+  title     = {A Type of Group-Elevators Control Algorithm Based on Fuzzy Rules},
+  booktitle = {2025 44th Chinese Control Conference (CCC)},
+  year      = {2025},
+  pages     = {2921--2927},
+  doi       = {10.23919/CCC64809.2025.11178834}
+}</pre><div class="actions"><button class="link" id="copy" type="button"><span class="zh">复制引用</span><span class="en" lang="en">Copy citation</span></button><a class="link" id="bib-download" download="wei-ccc-2025.bib"><span class="zh">下载 .bib</span><span class="en" lang="en">Download .bib</span></a><span role="status" id="copied"></span></div></div>
+    </article></div></section>
+<section id="awards" aria-labelledby="h-awards"><div class="head"><span class="index" aria-hidden="true">03</span><h2 id="h-awards"><span class="zh">国家级奖项</span><span class="en" lang="en">National awards</span></h2></div><div class="body"><div class="award"><div class="award-mark"><svg class="honor" viewBox="0 0 22 26" aria-hidden="true"><path d="m6 14-2 10 6-3 5 3 1-10" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="11" cy="9" r="7.6" fill="var(--paper)" stroke="currentColor" stroke-width="1.4"/><path fill="currentColor" d="m11 4 1.5 3.2 3.5.6-2.5 2.4.6 3.5-3.1-1.6-3.1 1.6.6-3.5L6 7.8l3.5-.6z"/></svg></div><div><h3><span class="zh">第二十七届中国机器人及人工智能大赛</span><span class="en" lang="en">27th China Robot and Artificial Intelligence Competition</span></h3><div class="sub"><span class="zh">Aelos 机器人挑战赛（开源鸿蒙版本）</span><span class="en" lang="en">Aelos Robot Challenge · OpenHarmony</span></div></div><div class="award-meta"><b><span class="zh">全国总决赛二等奖</span><span class="en" lang="en">Second Prize, National Finals</span></b><time class="date" datetime="2025-08">2025.08</time></div></div><div class="award"><div class="award-mark"><svg class="honor" viewBox="0 0 22 26" aria-hidden="true"><path d="m6 14-2 10 6-3 5 3 1-10" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="11" cy="9" r="7.6" fill="var(--paper)" stroke="currentColor" stroke-width="1.4"/><path fill="currentColor" d="m11 4 1.5 3.2 3.5.6-2.5 2.4.6 3.5-3.1-1.6-3.1 1.6.6-3.5L6 7.8l3.5-.6z"/></svg></div><div><h3><span class="zh">中华人民共和国教育部</span><span class="en" lang="en">Ministry of Education, China</span></h3><div class="sub"><span class="zh">2022–2023 学年 · 本专科生</span><span class="en" lang="en">2022–2023 academic year · Undergraduate</span></div></div><div class="award-meta"><b><span class="zh">国家奖学金</span><span class="en" lang="en">National Scholarship</span></b><time class="date" datetime="2023-12">2023.12</time></div></div><div class="award"><div class="award-mark"><svg class="honor" viewBox="0 0 22 26" aria-hidden="true"><path d="m6 14-2 10 6-3 5 3 1-10" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="11" cy="9" r="7.6" fill="var(--paper)" stroke="currentColor" stroke-width="1.4"/><path fill="currentColor" d="m11 4 1.5 3.2 3.5.6-2.5 2.4.6 3.5-3.1-1.6-3.1 1.6.6-3.5L6 7.8l3.5-.6z"/></svg></div><div><h3><span class="zh">第十五届全国大学生数学竞赛</span><span class="en" lang="en">15th Chinese Mathematics Competitions for College Students</span></h3><div class="sub"><span class="zh">非数学 A 类</span><span class="en" lang="en">Category A · Non-mathematics majors</span></div></div><div class="award-meta"><b><span class="zh">二等奖</span><span class="en" lang="en">Second Prize</span></b><time class="date" datetime="2023-12">2023.12</time></div></div><div class="award"><div class="award-mark"><svg class="honor" viewBox="0 0 22 26" aria-hidden="true"><path d="m6 14-2 10 6-3 5 3 1-10" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="11" cy="9" r="7.6" fill="var(--paper)" stroke="currentColor" stroke-width="1.4"/><path fill="currentColor" d="m11 4 1.5 3.2 3.5.6-2.5 2.4.6 3.5-3.1-1.6-3.1 1.6.6-3.5L6 7.8l3.5-.6z"/></svg></div><div><h3><span class="zh">中国工程机器人大赛暨国际公开赛</span><span class="en" lang="en">China Engineering Robot Competition and International Open</span></h3><div class="sub"><span class="zh">机器人移动项目 · 双轮竞速赛（本科院校组）</span><span class="en" lang="en">Two-wheeled robot race · Undergraduate division</span></div></div><div class="award-meta"><b><span class="zh">一等奖</span><span class="en" lang="en">First Prize</span></b><time class="date" datetime="2023-05">2023.05</time></div></div></div></section>
+<section id="experience" aria-labelledby="h-experience"><div class="head"><span class="index" aria-hidden="true">04</span><h2 id="h-experience"><span class="zh">学生工作经历</span><span class="en" lang="en">Student leadership</span></h2></div><div class="body"><div class="row"><div><h3><span class="zh">自动化学院学生会主席</span><span class="en" lang="en">Student Union President, School of Automation</span></h3><div class="sub"><span class="zh">中国地质大学（武汉）</span><span class="en" lang="en">China University of Geosciences (Wuhan)</span></div></div><div class="date"><time datetime="2024-06">2024.06</time> – <time datetime="2025-06">2025.06</time></div><p><span class="zh">分管学院文体工作。从加入体育部到担任学生会主席，三年间参与策划和组织了近 40 场文体活动。</span><span class="en" lang="en">I oversaw cultural and sporting events for the school. Across three years in the student union, I helped plan and run nearly 40 events.</span></p></div><div class="row"><div><h3><span class="zh">自动化学院体育部部长</span><span class="en" lang="en">Head of Sports, School of Automation</span></h3><div class="sub"><span class="zh">中国地质大学（武汉）</span><span class="en" lang="en">China University of Geosciences (Wuhan)</span></div></div><div class="date"><time datetime="2023">2023</time> – <time datetime="2024">2024</time></div><p><span class="zh">带领体育部筹办学院篮球赛和趣味运动会，协调场地、赛程和现场分工。</span><span class="en" lang="en">I led the team that organized basketball tournaments and recreational sports days, coordinating venues, schedules and event staff.</span></p></div></div></section>
+<section id="projects" aria-labelledby="h-projects"><div class="head"><span class="index" aria-hidden="true">05</span><h2 id="h-projects"><span class="zh">研究与开源</span><span class="en" lang="en">Research & code</span></h2></div><div class="body"><div class="project"><div class="type"><span class="zh">研究报告</span><span class="en" lang="en">Research report</span></div><div><h3><a class="projectlink" href="https://github.com/wxyAlkl/LiftLab-Peak-Research" target="_blank" rel="noopener noreferrer"><span class="zh">集中客流下三部电梯的协同调度与能耗评估</span><span class="en" lang="en">Coordinating three elevators during peak demand</span><svg class="arrow" aria-hidden="true"><use href="#out"/></svg></a></h3><div class="sub"><span class="zh">在相同的模拟客流下，比较空梯提前增援对候梯时间和能耗的影响。</span><span class="en" lang="en">A simulation study of how dispatching idle cars early affects wait times and energy use under identical passenger arrivals.</span></div></div></div><div class="project"><div class="type"><span class="zh">开源工具</span><span class="en" lang="en">Open source</span></div><div><h3><a class="projectlink" href="https://github.com/wxyAlkl/OpenLiftLab" target="_blank" rel="noopener noreferrer"><span class="zh">OpenLiftLab</span><span class="en" lang="en">OpenLiftLab</span><svg class="arrow" aria-hidden="true"><use href="#out"/></svg></a></h3><div class="sub"><span class="zh">用同一批乘客的出行记录回放不同调度策略，比较候梯时间、出行时间与能耗。</span><span class="en" lang="en">Replay the same passenger requests to compare wait times, trip times and energy use across dispatch strategies.</span></div></div></div><div class="project"><div class="type"><span class="zh">开源仿真</span><span class="en" lang="en">Open source</span></div><div><h3><a class="projectlink" href="https://github.com/wxyAlkl/aelos-craic-mujoco" target="_blank" rel="noopener noreferrer"><span class="zh">AELOS 家庭服务仿真</span><span class="en" lang="en">AELOS home service simulation</span><svg class="arrow" aria-hidden="true"><use href="#out"/></svg></a></h3><div class="sub"><span class="zh">用 Python 和 MuJoCo 复现比赛场地，让机器人自主推门、搬运食材和绕墙送餐。</span><span class="en" lang="en">A Python and MuJoCo recreation of the competition arena, where a robot opens doors, carries ingredients and navigates around walls to serve food.</span></div></div></div></div></section>
+</main>
+<footer>
+ <a href="https://github.com/wxyAlkl" rel="noopener noreferrer" target="_blank">© Xinyuan Wei <span aria-hidden="true">·</span> 魏莘远</a>
+ <a href="#top"><span class="zh">回到顶部 ↑</span><span class="en">Back to top ↑</span></a>
+</footer>
+</div>
+<script>
+(() => {
+  "use strict";
+  const $ = s => document.querySelector(s);
+  const lang = $("#lang"), menu = $("#menu"), header = $("header");
+  const floors = [...document.querySelectorAll("[data-floor]")];
+  const start = [3, 8, 5], position = start.slice();
+  const tr = (zh, en) => document.documentElement.lang === "en" ? en : zh;
+  let picked = null, timer;
+  function message() {
+    if (!picked) return;
+    const {car, target, moving} = picked;
+    const name = "ABC"[car];
+    $("#status").textContent = moving ? tr(name + " 梯 → " + target + " 楼", name + " → Floor " + target)
+       : tr(name + " 梯已到 " + target + " 楼", name + " at floor " + target);
+  }
+  function choose(target) {
+    // Illustrative nearest-car dispatch. Equal distances are resolved in A, B, C order.
+    const diff = position.map(level => Math.abs(target - level));
+    const car = diff.indexOf(Math.min(...diff));
+    const duration = matchMedia("(prefers-reduced-motion: reduce)").matches || !diff[car] ? 0 : 380 + diff[car] * 140;
+    position[car] = target;
+    const shift = (start[car] - target) * 22;
+    function move(el) {
+      el.style.setProperty("--duration", duration + "ms");
+      el.style.transform = "translateY(" + shift + "px)";
+    }
+    move($("#cabin-" + car));
+    if (car !== 1) move($("#tag-" + car));
+    $("#floor-" + car).textContent = "·" + String(target).padStart(2, "0");
+    floors.forEach(b => b.classList.toggle("chosen", Number(b.dataset.floor) === target));
+    clearTimeout(timer);
+    picked = {car, target, moving: duration > 0};
+    message();
+    if (duration) timer = setTimeout(() => { picked.moving = false; message(); }, duration);
+  }
+  floors.forEach(b => b.addEventListener("click", () => choose(Number(b.dataset.floor))));
+  function setLanguage(code) {
+    document.documentElement.lang = code;
+    document.title = tr("魏莘远 · Xinyuan Wei", "Xinyuan Wei · 魏莘远");
+    lang.setAttribute("aria-label", tr("Switch to English", "切换为简体中文"));
+    menu.setAttribute("aria-label", tr("菜单", "Menu"));
+    $("nav").setAttribute("aria-label", tr("导航", "Navigation"));
+    $(".floors").setAttribute("aria-label", tr("选择呼梯楼层", "Choose a floor"));
+    floors.forEach(b => b.setAttribute("aria-label", tr(b.dataset.floor + " 楼", "Floor " + b.dataset.floor)));
+    $("#copied").textContent = "";
+    message();
+  }
+  setLanguage(new URLSearchParams(location.search).get("lang") === "en" ? "en" : "zh-CN");
+  lang.addEventListener("click", () => {
+    setLanguage(tr("en", "zh-CN"));
+    try {
+      const next = new URL(location.href);
+      if (next.searchParams.has("lang")) next.searchParams.delete("lang");
+      if (document.documentElement.lang === "en") next.searchParams.set("lang", "en");
+      history.replaceState(null, "", next);
+    } catch { /* language switching also works on files with strict history rules */ }
+  });
+  function setMenu(show) {
+    header.classList.toggle("open", show);
+    menu.setAttribute("aria-expanded", String(show));
+  }
+  menu.addEventListener("click", () => setMenu(!header.classList.contains("open")));
+  document.addEventListener("click", e => {if (!menu.contains(e.target)) setMenu(false);});
+  document.addEventListener("keydown", e => {
+    if (e.key === "Escape" && header.classList.contains("open")) {
+      setMenu(false);
+      menu.focus();
+    }
+  });
+  const bib = $("#bib"), button = $("#citation"), pre = $("#bib pre");
+  $("#bib-download").setAttribute("href", "data:text/plain;charset=utf-8," + encodeURIComponent(pre.textContent + "\n"));
+  button.addEventListener("click", () => {
+    bib.hidden = !bib.hidden;
+    button.setAttribute("aria-expanded", String(!bib.hidden));
+    $("#copied").textContent = "";
+  });
+  $("#copy").addEventListener("click", async () => {
+    let ok = false;
+    try { await navigator.clipboard.writeText(pre.textContent); ok = true; }
+    catch {
+      const range = document.createRange();
+      range.selectNodeContents(pre);
+      const selection = window.getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      try { ok = document.execCommand("copy"); } catch {}
+      if (ok) selection.removeAllRanges();
+    }
+    $("#copied").textContent = ok ? tr("已复制", "Copied") : tr("已选中，请手动复制", "Selected. Copy with your keyboard.");
+  });
+})();
+
+</script>
+</body>
+</html>
