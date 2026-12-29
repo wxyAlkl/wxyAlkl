@@ -2,7 +2,10 @@
 
 <p align="right"><a href="https://wxyalkl.github.io/wxyAlkl/?lang=en"><strong>Academic homepage ↗</strong></a>　·　<a href="README.md">简体中文</a></p>
 
-I’m a master’s student at ShanghaiTech University. My research interests include robot perception, motion control, and human–robot interaction.
+I am pursuing a master’s degree in Electronic Information at ShanghaiTech University. My research interests include robot perception, motion control, and human–robot interaction.
+
+I welcome inquiries about research collaborations and open-source projects.<br>
+[**weixy12026@shanghaitech.edu.cn**](mailto:weixy12026@shanghaitech.edu.cn)
 
 ## Education
 
@@ -12,7 +15,7 @@ I’m a master’s student at ShanghaiTech University. My research interests inc
 
 **China University of Geosciences (Wuhan)** · School of Artificial Intelligence and Automation  
 2022.09 – 2026.06　B.Eng. in Automation  
-Undergraduate thesis on implementing a voice interface for the Unitree G1 robot using a large language model.
+Undergraduate thesis on speech interaction with the Unitree G1 humanoid robot using a large language model.
 
 ## Publications
 
@@ -21,7 +24,7 @@ Undergraduate thesis on implementing a voice interface for the Unitree G1 robot 
 First author · 44th Chinese Control Conference (CCC 2025), Chongqing, China, pp. 2921–2927.  
 [DOI](https://doi.org/10.23919/CCC64809.2025.11178834) · [IEEE Xplore](https://ieeexplore.ieee.org/document/11178834/) · [BibTeX](assets/wei-ccc-2025.bib)
 
-The nearest elevator may already be full. We used fuzzy rules to weight waiting time, the share of long waits, energy use and travel time according to each car’s load and pending tasks. I implemented the controller on a Siemens S7-1200 PLC and tested it in a hardware-in-the-loop simulation of three elevators serving ten floors.
+We developed a fuzzy rule-based algorithm for elevator group control. Based on each car’s load and pending tasks, the algorithm adjusts the weights assigned to mean waiting time, the proportion of long waits, energy consumption, and total operating time. I implemented the algorithm on a Siemens S7-1200 PLC and evaluated it in a hardware-in-the-loop simulation of three elevators serving ten floors.
 
 ## National Awards
 
@@ -40,17 +43,17 @@ The nearest elevator may already be full. We used fuzzy rules to weight waiting 
 **Student Union President, School of Automation**　2024.06 – 2025.06  
 China University of Geosciences (Wuhan)
 
-I oversaw cultural and sporting events for the school. Across three years in the student union, I helped plan and run nearly 40 events.
+As president, I oversaw the school’s cultural and sporting events. During my three years in the student union, I helped organize nearly 40 events.
 
 **Head of Sports, School of Automation**　2023 – 2024  
 China University of Geosciences (Wuhan)
 
-I led the team that organized basketball tournaments and recreational sports days, coordinating venues, schedules and event staff.
+I led the planning of basketball tournaments and recreational sports days, coordinating venues, schedules, and event staff.
 
 </details>
 
 ## Research Report and Open Source
 
-- [**Coordinating three elevators during peak demand**](https://github.com/wxyAlkl/LiftLab-Peak-Research)　A simulation study of how dispatching idle cars early affects wait times and energy use under identical passenger arrivals.
-- [**OpenLiftLab**](https://github.com/wxyAlkl/OpenLiftLab)　Replay the same passenger requests to compare wait times, trip times and energy use across dispatch strategies.
-- [**AELOS home service simulation**](https://github.com/wxyAlkl/aelos-craic-mujoco)　A Python and MuJoCo recreation of the competition arena, where a robot opens doors, carries ingredients and navigates around walls to serve food.
+- [**Coordinating three elevators during peak demand**](https://github.com/wxyAlkl/LiftLab-Peak-Research)　This simulation study examines how dispatching idle elevators in advance affects passenger waiting times and energy consumption under identical demand conditions.
+- [**OpenLiftLab**](https://github.com/wxyAlkl/OpenLiftLab)　An open-source simulation platform for comparing elevator dispatch strategies under identical demand conditions, with metrics for waiting time, journey time, and energy consumption.
+- [**AELOS home service simulation**](https://github.com/wxyAlkl/aelos-craic-mujoco)　A Python and MuJoCo simulation of a home service robotics competition, in which the robot opens doors, transports ingredients, and navigates around obstacles to deliver meals.
