@@ -34,7 +34,8 @@ The nearest elevator may already be full. We used fuzzy rules to weight waiting 
 - 2023.05　**China Engineering Robot Competition and International Open** · **First Prize**  
   Two-wheeled robot race · Undergraduate division
 
-## Student Leadership
+<details>
+<summary><strong>Student Leadership</strong></summary>
 
 **Student Union President, School of Automation**　2024.06 – 2025.06  
 China University of Geosciences (Wuhan)
@@ -45,6 +46,8 @@ I oversaw cultural and sporting events for the school. Across three years in the
 China University of Geosciences (Wuhan)
 
 I led the team that organized basketball tournaments and recreational sports days, coordinating venues, schedules and event staff.
+
+</details>
 
 ## Research Report and Open Source
 

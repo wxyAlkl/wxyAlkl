@@ -77,6 +77,15 @@ section{border-top:1px solid var(--line);display:grid;grid-template-columns:27.5
 h2{font-size:24px;line-height:1.45;font-weight:650;letter-spacing:.02em}
 html[lang=en] h2{font-size:25px;line-height:1.22;letter-spacing:-.55px}
 .index{font:500 14px/1.1 var(--mono);color:var(--blue)}
+#experience{display:block;padding:0}
+#experience summary{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:30px 0;cursor:pointer;list-style:none}
+#experience summary::-webkit-details-marker{display:none}
+#experience .head{margin:0;letter-spacing:normal}
+#experience summary:hover h2{color:var(--blue)}
+#experience .body{margin-left:27.5%;padding-bottom:47px}
+.disclosure{display:inline-flex;align-items:center;gap:7px;white-space:nowrap;font-size:14px;font-weight:600;color:var(--blue)}
+details:not([open]) .hide,details[open] .show{display:none}
+details[open] .disclosure .arrow{transform:rotate(180deg)}
 h3{font-size:20px;line-height:1.55;font-weight:650;letter-spacing:.01em}
 html[lang=en] h3{letter-spacing:-.025em}
 .sub{color:var(--quiet);font-size:15px;line-height:1.82;margin-top:5px}
@@ -170,6 +179,8 @@ footer a:hover .arrow{transform:translateY(-2px) rotate(180deg)}
  .floors button{min-height:34px;width:100%;aspect-ratio:auto}
  section{display:block;padding:33px 0 36px}
  .head{margin-bottom:19px}
+ #experience summary{padding:23px 0}
+ #experience .body{margin:0;padding-bottom:34px}
  h2,html[lang=en] h2{font-size:22px}
  .sub{font-size:14px;line-height:1.75}
  .date{font-size:13px}
@@ -204,6 +215,7 @@ footer a:hover .arrow{transform:translateY(-2px) rotate(180deg)}
  .caption{font-size:11.5px}
 }
 @media(max-width:360px){
+ #experience .head{font-size:19px;gap:8px;padding-right:0}
  .shell{width:91vw}
  .floors button{min-height:31px;font-size:13px}
  .caption{font-size:10px}
@@ -213,6 +225,9 @@ footer a:hover .arrow{transform:translateY(-2px) rotate(180deg)}
  *,*::before,*::after{scroll-behavior:auto!important;transition:none!important}
 }
 @media print{
+ #experience:has(details:not([open])),.disclosure{display:none}
+ #experience summary{padding:16px 0 10px}
+ #experience .body{margin:0;padding-bottom:16px}
  :root{--type:#000;--ink:#1c1d23;--quiet:#30323a}
  body{font-size:10pt}
  .shell{width:100%}
@@ -294,7 +309,15 @@ footer a:hover .arrow{transform:translateY(-2px) rotate(180deg)}
 }</pre><div class="actions"><button class="link" id="copy" type="button"><span class="zh">复制引用</span><span class="en" lang="en">Copy citation</span></button><a class="link" id="bib-download" download="wei-ccc-2025.bib"><span class="zh">下载 .bib</span><span class="en" lang="en">Download .bib</span></a><span role="status" id="copied"></span></div></div>
     </article></div></section>
 <section id="awards" aria-labelledby="h-awards"><div class="head"><span class="index" aria-hidden="true">03</span><h2 id="h-awards"><span class="zh">国家级奖项</span><span class="en" lang="en">National awards</span></h2></div><div class="body"><div class="award"><div class="award-mark"><svg class="honor" viewBox="0 0 22 26" aria-hidden="true"><path d="m6 14-2 10 6-3 5 3 1-10" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="11" cy="9" r="7.6" fill="var(--paper)" stroke="currentColor" stroke-width="1.4"/><path fill="currentColor" d="m11 4 1.5 3.2 3.5.6-2.5 2.4.6 3.5-3.1-1.6-3.1 1.6.6-3.5L6 7.8l3.5-.6z"/></svg></div><div><h3><span class="zh">第二十七届中国机器人及人工智能大赛</span><span class="en" lang="en">27th China Robot and Artificial Intelligence Competition</span></h3><div class="sub"><span class="zh">Aelos 机器人挑战赛（开源鸿蒙版本）</span><span class="en" lang="en">Aelos Robot Challenge · OpenHarmony</span></div></div><div class="award-meta"><b><span class="zh">全国总决赛二等奖</span><span class="en" lang="en">Second Prize, National Finals</span></b><time class="date" datetime="2025-08">2025.08</time></div></div><div class="award"><div class="award-mark"><svg class="honor" viewBox="0 0 22 26" aria-hidden="true"><path d="m6 14-2 10 6-3 5 3 1-10" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="11" cy="9" r="7.6" fill="var(--paper)" stroke="currentColor" stroke-width="1.4"/><path fill="currentColor" d="m11 4 1.5 3.2 3.5.6-2.5 2.4.6 3.5-3.1-1.6-3.1 1.6.6-3.5L6 7.8l3.5-.6z"/></svg></div><div><h3><span class="zh">中华人民共和国教育部</span><span class="en" lang="en">Ministry of Education, China</span></h3><div class="sub"><span class="zh">2022–2023 学年 · 本专科生</span><span class="en" lang="en">2022–2023 academic year · Undergraduate</span></div></div><div class="award-meta"><b><span class="zh">国家奖学金</span><span class="en" lang="en">National Scholarship</span></b><time class="date" datetime="2023-12">2023.12</time></div></div><div class="award"><div class="award-mark"><svg class="honor" viewBox="0 0 22 26" aria-hidden="true"><path d="m6 14-2 10 6-3 5 3 1-10" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="11" cy="9" r="7.6" fill="var(--paper)" stroke="currentColor" stroke-width="1.4"/><path fill="currentColor" d="m11 4 1.5 3.2 3.5.6-2.5 2.4.6 3.5-3.1-1.6-3.1 1.6.6-3.5L6 7.8l3.5-.6z"/></svg></div><div><h3><span class="zh">第十五届全国大学生数学竞赛</span><span class="en" lang="en">15th Chinese Mathematics Competitions for College Students</span></h3><div class="sub"><span class="zh">非数学 A 类</span><span class="en" lang="en">Category A · Non-mathematics majors</span></div></div><div class="award-meta"><b><span class="zh">二等奖</span><span class="en" lang="en">Second Prize</span></b><time class="date" datetime="2023-12">2023.12</time></div></div><div class="award"><div class="award-mark"><svg class="honor" viewBox="0 0 22 26" aria-hidden="true"><path d="m6 14-2 10 6-3 5 3 1-10" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="11" cy="9" r="7.6" fill="var(--paper)" stroke="currentColor" stroke-width="1.4"/><path fill="currentColor" d="m11 4 1.5 3.2 3.5.6-2.5 2.4.6 3.5-3.1-1.6-3.1 1.6.6-3.5L6 7.8l3.5-.6z"/></svg></div><div><h3><span class="zh">中国工程机器人大赛暨国际公开赛</span><span class="en" lang="en">China Engineering Robot Competition and International Open</span></h3><div class="sub"><span class="zh">机器人移动项目 · 双轮竞速赛（本科院校组）</span><span class="en" lang="en">Two-wheeled robot race · Undergraduate division</span></div></div><div class="award-meta"><b><span class="zh">一等奖</span><span class="en" lang="en">First Prize</span></b><time class="date" datetime="2023-05">2023.05</time></div></div></div></section>
-<section id="experience" aria-labelledby="h-experience"><div class="head"><span class="index" aria-hidden="true">04</span><h2 id="h-experience"><span class="zh">学生工作经历</span><span class="en" lang="en">Student leadership</span></h2></div><div class="body"><div class="row"><div><h3><span class="zh">自动化学院学生会主席</span><span class="en" lang="en">Student Union President, School of Automation</span></h3><div class="sub"><span class="zh">中国地质大学（武汉）</span><span class="en" lang="en">China University of Geosciences (Wuhan)</span></div></div><div class="date"><time datetime="2024-06">2024.06</time> – <time datetime="2025-06">2025.06</time></div><p><span class="zh">分管学院文体工作。从加入体育部到担任学生会主席，三年间参与策划和组织了近 40 场文体活动。</span><span class="en" lang="en">I oversaw cultural and sporting events for the school. Across three years in the student union, I helped plan and run nearly 40 events.</span></p></div><div class="row"><div><h3><span class="zh">自动化学院体育部部长</span><span class="en" lang="en">Head of Sports, School of Automation</span></h3><div class="sub"><span class="zh">中国地质大学（武汉）</span><span class="en" lang="en">China University of Geosciences (Wuhan)</span></div></div><div class="date"><time datetime="2023">2023</time> – <time datetime="2024">2024</time></div><p><span class="zh">带领体育部筹办学院篮球赛和趣味运动会，协调场地、赛程和现场分工。</span><span class="en" lang="en">I led the team that organized basketball tournaments and recreational sports days, coordinating venues, schedules and event staff.</span></p></div></div></section>
+<section id="experience" aria-labelledby="h-experience">
+  <details>
+    <summary>
+      <h2 class="head" id="h-experience"><span class="index" aria-hidden="true">04</span><span class="zh">学生工作经历</span><span class="en" lang="en">Student leadership</span></h2>
+      <span class="disclosure"><span class="show"><span class="zh">展开</span><span class="en" lang="en">Show</span></span><span class="hide"><span class="zh">收起</span><span class="en" lang="en">Hide</span></span><svg class="arrow" aria-hidden="true"><use href="#expand"/></svg></span>
+    </summary>
+    <div class="body"><div class="row"><div><h3><span class="zh">自动化学院学生会主席</span><span class="en" lang="en">Student Union President, School of Automation</span></h3><div class="sub"><span class="zh">中国地质大学（武汉）</span><span class="en" lang="en">China University of Geosciences (Wuhan)</span></div></div><div class="date"><time datetime="2024-06">2024.06</time> – <time datetime="2025-06">2025.06</time></div><p><span class="zh">分管学院文体工作。从加入体育部到担任学生会主席，三年间参与策划和组织了近 40 场文体活动。</span><span class="en" lang="en">I oversaw cultural and sporting events for the school. Across three years in the student union, I helped plan and run nearly 40 events.</span></p></div><div class="row"><div><h3><span class="zh">自动化学院体育部部长</span><span class="en" lang="en">Head of Sports, School of Automation</span></h3><div class="sub"><span class="zh">中国地质大学（武汉）</span><span class="en" lang="en">China University of Geosciences (Wuhan)</span></div></div><div class="date"><time datetime="2023">2023</time> – <time datetime="2024">2024</time></div><p><span class="zh">带领体育部筹办学院篮球赛和趣味运动会，协调场地、赛程和现场分工。</span><span class="en" lang="en">I led the team that organized basketball tournaments and recreational sports days, coordinating venues, schedules and event staff.</span></p></div></div>
+  </details>
+</section>
 <section id="projects" aria-labelledby="h-projects"><div class="head"><span class="index" aria-hidden="true">05</span><h2 id="h-projects"><span class="zh">研究与开源</span><span class="en" lang="en">Research & code</span></h2></div><div class="body"><div class="project"><div class="type"><span class="zh">研究报告</span><span class="en" lang="en">Research report</span></div><div><h3><a class="projectlink" href="https://github.com/wxyAlkl/LiftLab-Peak-Research" target="_blank" rel="noopener noreferrer"><span class="zh">集中客流下三部电梯的协同调度与能耗评估</span><span class="en" lang="en">Coordinating three elevators during peak demand</span><svg class="arrow" aria-hidden="true"><use href="#out"/></svg></a></h3><div class="sub"><span class="zh">在相同的模拟客流下，比较空梯提前增援对候梯时间和能耗的影响。</span><span class="en" lang="en">A simulation study of how dispatching idle cars early affects wait times and energy use under identical passenger arrivals.</span></div></div></div><div class="project"><div class="type"><span class="zh">开源工具</span><span class="en" lang="en">Open source</span></div><div><h3><a class="projectlink" href="https://github.com/wxyAlkl/OpenLiftLab" target="_blank" rel="noopener noreferrer"><span class="zh">OpenLiftLab</span><span class="en" lang="en">OpenLiftLab</span><svg class="arrow" aria-hidden="true"><use href="#out"/></svg></a></h3><div class="sub"><span class="zh">用同一批乘客的出行记录回放不同调度策略，比较候梯时间、出行时间与能耗。</span><span class="en" lang="en">Replay the same passenger requests to compare wait times, trip times and energy use across dispatch strategies.</span></div></div></div><div class="project"><div class="type"><span class="zh">开源仿真</span><span class="en" lang="en">Open source</span></div><div><h3><a class="projectlink" href="https://github.com/wxyAlkl/aelos-craic-mujoco" target="_blank" rel="noopener noreferrer"><span class="zh">AELOS 家庭服务仿真</span><span class="en" lang="en">AELOS home service simulation</span><svg class="arrow" aria-hidden="true"><use href="#out"/></svg></a></h3><div class="sub"><span class="zh">用 Python 和 MuJoCo 复现比赛场地，让机器人自主推门、搬运食材和绕墙送餐。</span><span class="en" lang="en">A Python and MuJoCo recreation of the competition arena, where a robot opens doors, carries ingredients and navigates around walls to serve food.</span></div></div></div></div></section>
 </main>
 <footer>
@@ -365,6 +388,9 @@ footer a:hover .arrow{transform:translateY(-2px) rotate(180deg)}
     menu.setAttribute("aria-expanded", String(show));
   }
   menu.addEventListener("click", () => setMenu(!header.classList.contains("open")));
+  $('nav a[href="#experience"]').addEventListener("click", () => {
+    $("#experience details").open = true;
+  });
   document.addEventListener("click", e => {if (!menu.contains(e.target)) setMenu(false);});
   document.addEventListener("keydown", e => {
     if (e.key === "Escape" && header.classList.contains("open")) {
